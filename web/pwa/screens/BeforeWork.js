@@ -38,6 +38,7 @@ import { fr } from "@codegouvfr/react-dsfr";
 import { WarningRealTimeEntry } from "../components/WarningRealTimeEntry";
 import { useLastMissionEditType } from "../../common/useLastMissionEditType";
 import PushNotificationBanner from "common/components/PushNotificationBanner";
+import IntelligentReminderGate from "../components/IntelligentReminderGate";
 
 const MAX_NON_VALIDATED_MISSIONS_TO_DISPLAY = 5;
 
@@ -124,8 +125,36 @@ export function BeforeWork({ openHistory, missions }) {
 
   const { onEnterNewMissionFunnel } = useNewMissionFunnel(); 
   const onEnterNewHolidayFunnel = () => openHolidaysModal();
+  const [clock, setClock] = React.useState(() => new Date());
+  const [startReminderDismissed, setStartReminderDismissed] = React.useState(
+    false
+  );
 
   const classes = useStyles();
+
+  const selectedCompany =
+    companies.find(c => c.id === store.lastSelectedCompanyId()) || companies[0];
+  const intelligentSettings = selectedCompany?.settings || {};
+  const intelligentConfig =
+    intelligentSettings.intelligentNotificationsConfig || {};
+  const startTime =
+    intelligentConfig.startTime || intelligentConfig.start_time || "07:00";
+  const workDays =
+    intelligentConfig.workDays || intelligentConfig.work_days || [0, 1, 2, 3, 4];
+  const localWeekday = (clock.getDay() + 6) % 7;
+  const [startHour, startMinute] = startTime.split(":").map(Number);
+  const scheduledStart = new Date(clock);
+  scheduledStart.setHours(startHour, startMinute, 0, 0);
+  const dateKey = `${clock.getFullYear()}-${String(clock.getMonth() + 1).padStart(
+    2,
+    "0"
+  )}-${String(clock.getDate()).padStart(2, "0")}`;
+  const startDismissKey = `mobilic-intelligent-start-dismissed:${userId}:${dateKey}`;
+  const startReminderOpen =
+    Boolean(intelligentSettings.intelligentNotificationsEnabled) &&
+    !startReminderDismissed &&
+    workDays.includes(localWeekday) &&
+    clock >= scheduledStart;
 
   const currentTime = startOfDay(new Date(Date.now()));
 
@@ -164,8 +193,40 @@ export function BeforeWork({ openHistory, missions }) {
     }
   }, []);
 
+  React.useEffect(() => {
+    const timer = window.setInterval(() => setClock(new Date()), 30000);
+    try {
+      setStartReminderDismissed(window.localStorage.getItem(startDismissKey) === "true");
+    } catch {
+      setStartReminderDismissed(false);
+    }
+    return () => window.clearInterval(timer);
+  }, [startDismissKey]);
+
+  function dismissStartReminder() {
+    try {
+      window.localStorage.setItem(startDismissKey, "true");
+    } catch {
+      // The gate still closes for this session if storage is unavailable.
+    }
+    setStartReminderDismissed(true);
+  }
+
   return (
     <Container maxWidth={false} className={classes.outer} disableGutters>
+      <IntelligentReminderGate
+        open={startReminderOpen}
+        kind="service-start"
+        onClose={dismissStartReminder}
+        onStartMission={() => {
+          dismissStartReminder();
+          onEnterNewMissionFunnel();
+        }}
+        onNotWorkingToday={() => {
+          dismissStartReminder();
+          onEnterNewHolidayFunnel();
+        }}
+      />
       <MobilicHeader forceMobile />
       <PushNotificationBanner />
       <Box sx={{ display: "grid", alignItems: "start" }}>

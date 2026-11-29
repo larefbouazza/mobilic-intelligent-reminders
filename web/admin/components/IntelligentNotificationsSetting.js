@@ -5,7 +5,7 @@ import { SimpleToggleSetting } from "./Setting";
 
 const DEFAULT_CONFIG = {
   timezone: "Europe/Paris",
-  startTime: "08:00",
+  startTime: "07:00",
   endTime: "17:00",
   breakReminderTime: "12:00",
   breakDurationMinutes: 60,

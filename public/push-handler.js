@@ -21,7 +21,11 @@ self.addEventListener("push", function (event) {
     tag: payload.tag || "mobilic-notification",
     renotify: true,
     silent: false,
-    requireInteraction: true
+    requireInteraction: true,
+    // Android may use this pattern when vibration is allowed for the browser
+    // notification channel. iOS decides vibration from its own notification
+    // and Focus settings.
+    vibrate: payload.vibrate || [180, 90, 180, 90, 360]
   };
 
   // Intelligent reminders may provide OS-level actions. Existing campaign

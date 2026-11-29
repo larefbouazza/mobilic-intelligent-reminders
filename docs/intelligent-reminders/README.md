@@ -29,7 +29,15 @@ the equivalent validation.
 - Break reminders expose three icon actions: start the break, remind later, or
   confirm that the break was already taken. Android and iOS may render the
   icon/title arrangement slightly differently.
+- When the PWA is open, the reminder is promoted to a full-screen in-app gate:
+  it has no close button and remains until the worker chooses an action or
+  selects the explicit "not working today" option. This is an in-app gate,
+  not an operating-system full-screen intent.
 - The driver-safety notice is included in reminder payloads.
+- Push notifications request a short vibration pattern and the normal system
+  notification sound. The browser/phone may suppress either one through
+  silent mode, Focus/Do Not Disturb, permissions, or notification-channel
+  settings; a PWA cannot override those operating-system controls.
 - No push secret, token, employee data, or production URL belongs in Git.
 
 The backend data model, migration, deterministic planner, local demo and

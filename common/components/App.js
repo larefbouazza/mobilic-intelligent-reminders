@@ -3,12 +3,19 @@ import values from "lodash/values";
 import { useStoreSyncedWithLocalStorage } from "common/store/store";
 import { useActions } from "common/utils/actions";
 import { History } from "../../web/pwa/screens/History";
-import { Switch, Route, useRouteMatch, useHistory } from "react-router-dom";
+import {
+  Switch,
+  Route,
+  useRouteMatch,
+  useHistory,
+  useLocation
+} from "react-router-dom";
 import { useApi } from "../utils/api";
 import EditPastMission from "../../web/pwa/components/EditPastMission";
 import { makeStyles } from "@mui/styles";
 import { Main } from "../../web/common/semantics/Main";
 import { useStoreMissions } from "../store/contextMissions";
+import IntelligentReminderGate from "../../web/pwa/components/IntelligentReminderGate";
 
 const useStyles = makeStyles((theme) => ({
   appContainer: {
@@ -22,6 +29,7 @@ const useStyles = makeStyles((theme) => ({
 function AppComponent({ ScreenComponent }) {
   const { path } = useRouteMatch();
   const history = useHistory();
+  const location = useLocation();
   const store = useStoreSyncedWithLocalStorage();
 
   const actions = useActions();
@@ -44,6 +52,13 @@ function AppComponent({ ScreenComponent }) {
   } = useStoreMissions();
 
   const classes = useStyles();
+  const reminderParams = new URLSearchParams(location.search);
+  const reminderKind = reminderParams.get("intelligentReminder");
+  const reminderAction = reminderParams.get("action");
+
+  function clearIntelligentReminder() {
+    history.replace({ pathname: location.pathname, search: "" });
+  }
 
   function openHistory(missionId = null, state = null) {
     history.push(
@@ -117,6 +132,12 @@ function AppComponent({ ScreenComponent }) {
           />
         </Route>
       </Switch>
+      <IntelligentReminderGate
+        open={Boolean(reminderKind)}
+        kind={reminderKind}
+        selectedAction={reminderAction}
+        onClose={clearIntelligentReminder}
+      />
     </Main>
   );
 }
