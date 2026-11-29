@@ -13,6 +13,7 @@ import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import ExploreIcon from "@mui/icons-material/Explore";
 import EventBusyIcon from "@mui/icons-material/EventBusy";
 import PauseCircleFilledIcon from "@mui/icons-material/PauseCircleFilled";
+import HistoryIcon from "@mui/icons-material/History";
 
 const useStyles = makeStyles(theme => ({
   page: {
@@ -88,6 +89,7 @@ export default function IntelligentReminderGate({
   const classes = useStyles();
   const isStart = kind === "service-start";
   const isEnd = kind === "service-end";
+  const isResume = kind === "break-resume";
   const title = isStart
     ? "Commencer le travail"
     : isEnd
@@ -112,7 +114,6 @@ export default function IntelligentReminderGate({
     >
       <Box className={classes.page} role="dialog" aria-modal="true">
         <Box className={classes.header}>
-          <Typography variant="overline">TOKRIZE · RAPPEL IMPORTANT</Typography>
           <Typography variant="h4" fontWeight={700}>
             {title}
           </Typography>
@@ -145,18 +146,18 @@ export default function IntelligentReminderGate({
             <Stack spacing={2}>
               <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
                 <ActionCard
-                  icon={isEnd ? CheckCircleIcon : PauseCircleFilledIcon}
-                  label={isEnd ? "Terminer mon service" : "Commencer ma pause"}
+                  icon={isResume ? PlayArrowIcon : isEnd ? CheckCircleIcon : PauseCircleFilledIcon}
+                  label={isResume ? "Choisir l’activité" : isEnd ? "Terminer" : "Prendre une pause"}
                   onClick={() => choose("confirm")}
                 />
                 <ActionCard
                   icon={AccessTimeIcon}
-                  label={isEnd ? "Je travaille encore" : "Me rappeler plus tard"}
+                  label={isEnd ? "Continuer" : isResume ? "Rester en pause" : "Plus tard"}
                   onClick={() => choose("later")}
                 />
                 <ActionCard
-                  icon={CheckCircleIcon}
-                  label={isEnd ? "Me rappeler dans 10 min" : "J’ai déjà pris ma pause"}
+                  icon={HistoryIcon}
+                  label={isEnd || isResume ? "Dans 10 min" : "Déjà prise"}
                   onClick={() => choose("done")}
                 />
               </Stack>

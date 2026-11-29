@@ -22,7 +22,6 @@ import { fr } from "@codegouvfr/react-dsfr";
 import { Navigation } from "./Navigation";
 import { useModals } from "common/utils/modals";
 import { useStoreMissions } from "common/store/contextMissions";
-import { Header } from "@codegouvfr/react-dsfr/Header";
 import { Select } from "@codegouvfr/react-dsfr/Select";
 import TokrizeLogo from "common/assets/images/tokrize-logo.svg";
 import { useIsWidthDown } from "common/utils/useWidth";
@@ -439,23 +438,53 @@ const quickAccessItemsPublic = [
   }
 ];
 
-export const DSFR_BRAND_TOP = <>TOKRIZE<br />TEMPS PRO</>;
+function TokrizeTopBar({ homePath, navigation = [], quickAccessItems = [] }) {
+  function displayLink(item, index) {
+    if (React.isValidElement(item)) return item;
+    const { linkProps, buttonProps, text, iconId, isActive } = item;
+    const label = (
+      <>
+        {iconId && <span className={iconId + " fr-icon--sm"} aria-hidden="true" />}
+        {text}
+      </>
+    );
+    if (buttonProps) {
+      return <button key={index} {...buttonProps} aria-label="Menu">{label}</button>;
+    }
+    const { to, ...props } = linkProps;
+    return (
+      <Link key={index}
+        {...props}
+        {...(to?.startsWith("https://") ? { href: to } : { to })}
+        aria-current={isActive ? "page" : undefined}>
+        {label}
+      </Link>
+    );
+  }
 
-const commonHeaderProps = {
-  brandTop: DSFR_BRAND_TOP,
-  operatorLogo: {
-    alt: "Tokrize Temps Pro",
-    imgUrl: TokrizeLogo,
-    orientation: "horizontal"
-  },
-};
+  return (
+    <Box component="header" sx={{ px: 3, py: 2, borderBottom: "1px solid #dae6ed" }}>
+      <Box sx={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 2 }}>
+        <Link to={homePath} underline="none" sx={{ mr: "auto" }}>
+          <img src={TokrizeLogo} alt="Tokrize Temps Pro" style={{ width: 156, maxWidth: "100%" }} />
+        </Link>
+        {quickAccessItems.map(displayLink)}
+      </Box>
+      {navigation.length > 0 && (
+        <Box component="nav" aria-label="Navigation principale"
+          sx={{ mt: 2, display: "flex", flexWrap: "wrap", gap: 2 }}>
+          {navigation.map(displayLink)}
+        </Box>
+      )}
+    </Box>
+  );
+}
 
 function AppHeader({ disableMenu = false }) {
   const store = useStoreSyncedWithLocalStorage();
 
   const location = useLocation();
   const [openNavDrawer, setOpenNavDrawer] = React.useState(false);
-  const classes = useStyles();
   const userInfo = store.userInfo();
   const isLgDown = useIsWidthDown("lg");
 
@@ -530,18 +559,9 @@ function AppHeader({ disableMenu = false }) {
           isLgDown ? (
             <MobileHeaderConnected openNavigationMenu={openNavigationMenu} homePath={homePath} open={openNavDrawer} disableMenu={disableMenu} />
           ) : (
-            <Header
-              {...commonHeaderProps}
-              homeLinkProps={{
-                to: homePath,
-                title: 'Accueil - Tokrize Connecté'
-              }}
-              id="fr-header-simple-header-connected"
+            <TokrizeTopBar
+              homePath={homePath}
               quickAccessItems={disableMenu ? undefined : quickAccessItemsConnected}
-              classes={{
-                root: "tokrize-dsfr-header",
-                toolsLinks: classes.headerToolsLinks,
-              }}
             />
           )
         }
@@ -559,13 +579,8 @@ function AppHeader({ disableMenu = false }) {
     )
   } else {
     return (
-      <Header
-        {...commonHeaderProps}
-        homeLinkProps={{
-          to: '/',
-          title: 'Accueil - Tokrize'
-        }}
-        id="fr-header-simple-header"
+      <TokrizeTopBar
+        homePath="/"
         navigation={disableMenu ? undefined : navigation}
         quickAccessItems={disableMenu ? undefined : quickAccessItemsPublic}
       />

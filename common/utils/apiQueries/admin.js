@@ -151,6 +151,23 @@ export const THIRD_PARTY_CLIENTS_COMPANY_QUERY = gql`
   }
 `;
 
+export const ADMIN_PREVENTIVE_ALERTS_QUERY = gql`
+  query adminPreventiveAlerts($id: Int!, $companyIds: [Int]) {
+    user(id: $id) {
+      adminedCompanies(companyIds: $companyIds) {
+        id
+        preventiveAlerts {
+          id
+          kind
+          status
+          scheduledFor
+          payload
+        }
+      }
+    }
+  }
+`;
+
 export const ADMIN_COMPANIES_QUERY = gql`
   ${COMPANY_SETTINGS_FRAGMENT}
   query adminCompanies(
@@ -164,17 +181,6 @@ export const ADMIN_COMPANIES_QUERY = gql`
         name
         nbWorkers
         ...CompanySettings
-        preventiveAlerts {
-          id
-          userId
-          kind
-          status
-          scheduledFor
-          sentAt
-          respondedAt
-          payload
-          failureReason
-        }
         dashboardSummary {
           pendingValidationsCount
         }

@@ -38,6 +38,9 @@ import { WarningRealTimeEntry } from "../components/WarningRealTimeEntry";
 import { useLastMissionEditType } from "../../common/useLastMissionEditType";
 import PushNotificationBanner from "common/components/PushNotificationBanner";
 import IntelligentReminderGate from "../components/IntelligentReminderGate";
+import PlayArrowRoundedIcon from "@mui/icons-material/PlayArrowRounded";
+import EventBusyOutlinedIcon from "@mui/icons-material/EventBusyOutlined";
+import HistoryRoundedIcon from "@mui/icons-material/HistoryRounded";
 
 const MAX_NON_VALIDATED_MISSIONS_TO_DISPLAY = 5;
 
@@ -270,7 +273,8 @@ export function BeforeWork({ openHistory, missions }) {
             onClick={onEnterNewMissionFunnel}
             className={classes.startButton}
           >
-            Commencer une mission
+            <PlayArrowRoundedIcon aria-hidden="true" />
+            &nbsp;Mission
           </Button>
           <LoadingButton
             className={classes.subButton}
@@ -278,21 +282,20 @@ export function BeforeWork({ openHistory, missions }) {
               onEnterNewHolidayFunnel();
             }}
             priority="tertiary no outline"
-            iconId="fr-icon-calendar-2-fill"
-            iconPosition="left"
+            title="Renseigner une indisponibilité"
           >
-            Renseigner une indisponibilité
+            <EventBusyOutlinedIcon aria-hidden="true" />
+            &nbsp;Indisponibilité
           </LoadingButton>
           <Button
             onClick={() => {
               openHistory();
             }}
             priority="tertiary no outline"
-            iconId="fr-icon-arrow-right-line"
-            iconPosition="right"
             className={classes.histoButton}
           >
-            Voir mon historique
+            <HistoryRoundedIcon aria-hidden="true" />
+            &nbsp;Historique
           </Button>
         </Stack>
       </Stack>

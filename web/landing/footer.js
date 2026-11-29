@@ -1,70 +1,34 @@
 import React from "react";
-import { Footer as DSFooter } from "@codegouvfr/react-dsfr/Footer";
+import Box from "@mui/material/Box";
+import TokrizeLogo from "common/assets/images/tokrize-logo.svg";
 import { Follow } from "./follow";
-import { DSFR_BRAND_TOP } from "../common/Header";
+import { Link } from "../common/LinkButton";
+
+const footerLinks = [
+  ["Accessibilité", "/accessibility"],
+  ["Mentions légales", "/legal-notices/"],
+  ["Sécurité", "/security-accreditation"],
+  ["Configuration requise", "/compatibility"],
+  ["CGU", "/legal-notices/"],
+  ["Données personnelles", "/donnees-personnelles/"],
+  ["Statistiques", "/stats"],
+  ["Documentation API", "/legal-notices/"]
+];
 
 export function Footer({ withFollow = true }) {
   return (
     <>
       {withFollow && <Follow />}
-      <DSFooter
-        brandTop={DSFR_BRAND_TOP}
-        homeLinkProps={{
-          to: "/",
-          title: "Accueil - Tokrize Temps Pro"
-        }}
-        accessibility="non compliant"
-        accessibilityLinkProps={{ to: "/accessibility" }}
-        contentDescription={
-          <>
-            Tokrize Temps Pro est une solution indépendante de suivi du temps
-            de travail, des pauses et des équipes mobiles.
-          </>
-        }
-        termsLinkProps={{
-          to: "/legal-notices"
-        }}
-        bottomItems={[
-          {
-            text: "Sécurité",
-            linkProps: { to: "/security-accreditation" }
-          },
-          {
-            text: "Configuration requise",
-            linkProps: { to: "/compatibility" }
-          },
-          {
-            text: "CGU",
-            linkProps: { to: "/legal-notices" }
-          },
-          {
-            text: "Données personnelles",
-            linkProps: { to: "/donnees-personnelles" }
-          },
-          {
-            text: "Statistiques",
-            linkProps: { to: "/stats" }
-          },
-          {
-            text: "Documentation API",
-            linkProps: { to: "/legal-notices" }
-          }
-        ]}
-        domains={["tokrize.com"]}
-        license={
-          <>
-            Sauf mention explicite de propriété intellectuelle détenue par des
-            tiers, les contenus de ce site sont proposés sous{" "}
-            <a
-              href="https://github.com/larefbouazza/tokrize-intelligent-reminders/blob/main/LICENSE.txt"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              licence MIT
-            </a>
-          </>
-        }
-      />
+      <Box component="footer" sx={{ px: 3, py: 3, borderTop: "1px solid #dae6ed" }}>
+        <Link to="/" underline="none">
+          <img src={TokrizeLogo} alt="Tokrize Temps Pro" style={{ width: 156 }} />
+        </Link>
+        <Box component="nav" aria-label="Informations Tokrize"
+          sx={{ display: "flex", flexWrap: "wrap", gap: 2, mt: 2 }}>
+          {footerLinks.map(([label, to]) => <Link key={label} to={to}>{label}</Link>)}
+          <Link href="/source-license.txt">Licence du code</Link>
+        </Box>
+      </Box>
     </>
   );
 }

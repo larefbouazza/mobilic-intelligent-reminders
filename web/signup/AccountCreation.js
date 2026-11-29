@@ -202,7 +202,7 @@ export function AccountCreation({ employeeInvite, isAdmin }) {
                       <p className="fr-hr" />
                     </div>
                   )}
-                  {isAdmin && (
+                  {isAdmin && process.env.REACT_APP_FRANCE_CONNECT_CLIENT_ID && (
                     <>
                       <div className="fr-mb-6v">
                         <h6>Via FranceConnect</h6>

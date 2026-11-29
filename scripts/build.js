@@ -215,4 +215,5 @@ function copyPublicFolder() {
     dereference: true,
     filter: file => file !== paths.appHtml
   });
+  fs.copySync(path.join(paths.appPath, "LICENSE.txt"), path.join(paths.appBuild, "source-license.txt"));
 }

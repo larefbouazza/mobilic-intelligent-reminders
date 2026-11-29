@@ -5,6 +5,16 @@ default. It adds company-admin settings, a preventive-alert audit panel, and
 three optional Web Push actions with icons for each worker reminder. Existing Tokrize activity and authentication flows
 remain the source of truth.
 
+The complete application is built with `scripts/build.js` into `build/`.
+It requires a running Tokrize API and the original authentication and company
+memberships. The standalone published demonstration is built separately into
+`dist/` and has no accounts.
+
+Managers sign in with their own accounts and open **Entreprise → Alertes
+préventives**. This panel fetches the selected company's alerts every 30 seconds
+while open. If a phone notification is unavailable, the alert still appears
+here. Teammates and administrators of another company cannot read it.
+
 ## Validate locally
 
 From this repository on Windows:

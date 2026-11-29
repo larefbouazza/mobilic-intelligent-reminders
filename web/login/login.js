@@ -265,13 +265,17 @@ export default function Login() {
             <PaperContainerTitle variant="h3">
               Entreprise ou salarié
             </PaperContainerTitle>
-            <FranceConnectContainer
-              onButtonClick={() => {
-                const callbackUrl = buildCallbackUrl();
-                window.location.href = buildFranceConnectUrl(callbackUrl);
-              }}
-            />
-            <p className="fr-hr-or">ou</p>
+            {process.env.REACT_APP_FRANCE_CONNECT_CLIENT_ID && (
+              <>
+                <FranceConnectContainer
+                  onButtonClick={() => {
+                    const callbackUrl = buildCallbackUrl();
+                    window.location.href = buildFranceConnectUrl(callbackUrl);
+                  }}
+                />
+                <p className="fr-hr-or">ou</p>
+              </>
+            )}
             <Box my={1}>
               <form
                 className="vertical-form"

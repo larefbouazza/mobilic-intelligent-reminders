@@ -87,6 +87,7 @@ function InternalAdmin() {
   const location = useLocation();
   const isMdUp = useIsWidthUp("md");
   const hasReportedDashboardReady = React.useRef(false);
+  const handledAlertLink = React.useRef(null);
 
   const views = ADMIN_VIEWS.map((view) => {
     const viewLabel = pluralizeEntrepriseLabel(view.label, companies.length);
@@ -186,6 +187,24 @@ function InternalAdmin() {
   React.useEffect(() => {
     if (adminStore.companyId) loadDataCompanyEssentials();
   }, [adminStore.companyId]);
+
+  React.useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    if (params.get("tab") !== "preventive-alerts") {
+      handledAlertLink.current = null;
+      return;
+    }
+    const companyId = Number(params.get("company"));
+    if (handledAlertLink.current === location.search ||
+        !companies.some(item => item.id === companyId)) return;
+    handledAlertLink.current = location.search;
+    if (companyId !== adminStore.companyId) {
+      adminStore.dispatch({
+        type: ADMIN_ACTIONS.updateCompanyId,
+        payload: { companyId }
+      });
+    }
+  }, [location.search, companies, adminStore.companyId]);
 
 
   React.useEffect(() => {

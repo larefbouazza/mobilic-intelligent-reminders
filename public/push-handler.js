@@ -18,7 +18,9 @@ self.addEventListener("push", function (event) {
     icon: "/tokrize-mark.svg",
     badge: "/tokrize-mark.svg",
     data: payload.data || {},
-    tag: payload.tag || "tokrize-notification",
+    tag: payload.tag || (payload.data && payload.data.intelligentReminderEventId
+      ? "tokrize-reminder-" + payload.data.intelligentReminderEventId
+      : "tokrize-notification"),
     renotify: true,
     silent: false,
     requireInteraction: true,
@@ -49,6 +51,11 @@ self.addEventListener("notificationclick", function (event) {
   var action = (data.actions || []).find(function (item) {
     return item.action === event.action;
   });
+  var destination = new URL(
+    (action && action.url) || data.url || "/app",
+    self.location.origin
+  );
+  if (destination.origin !== self.location.origin) return;
   if (data.campaignId && data.clickToken) {
     fetch(
       "/api/campaign-click?c=" + data.campaignId + "&t=" + data.clickToken,
@@ -57,15 +64,17 @@ self.addEventListener("notificationclick", function (event) {
   }
 
   event.waitUntil(
-    clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (clientList) {
+    clients.matchAll({ type: "window", includeUncontrolled: true }).then(async function (clientList) {
       for (var client of clientList) {
-        if (client.url.includes(self.location.origin) && "focus" in client) {
-          return client.focus();
+        if (new URL(client.url).origin === self.location.origin && "focus" in client) {
+          if (client.url === destination.href) return client.focus();
+          var navigated = await client.navigate(destination.href).catch(function () {
+            return null;
+          });
+          if (navigated) return navigated.focus();
         }
       }
-      return clients.openWindow(
-        (action && action.url) || data.url || "/app"
-      );
+      return clients.openWindow(destination.href);
     })
   );
 });

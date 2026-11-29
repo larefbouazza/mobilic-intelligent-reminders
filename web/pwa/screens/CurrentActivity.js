@@ -11,6 +11,8 @@ import { useModals } from "common/utils/modals";
 import { missionLastLessThanAMinute } from "common/utils/mission";
 import Notice from "../../common/Notice";
 import { TokrizeHeader } from "../../common/Header";
+import IntelligentReminderGate from "../components/IntelligentReminderGate";
+import { useHistory, useLocation } from "react-router-dom";
 
 export function CurrentActivity({
   latestActivity,
@@ -27,11 +29,32 @@ export function CurrentActivity({
 }) {
   const currentTeam = resolveTeamAt(currentMission.teamChanges, now());
   const modals = useModals();
+  const history = useHistory();
+  const location = useLocation();
+  const snoozeTimeout = React.useRef(null);
+  const [snoozedReminder, setSnoozedReminder] = React.useState(null);
+  const [dismissedPause, setDismissedPause] = React.useState(null);
+  const [currentTime, setCurrentTime] = React.useState(now);
+  const params = new URLSearchParams(location.search);
+  const settings = currentMission.company?.settings;
+  const breakMinutes = settings?.intelligentNotificationsConfig?.break_duration_minutes ?? 60;
+  const isPaused = Boolean(latestActivity.endTime);
+  const pauseReminderDue = isPaused && dismissedPause !== latestActivity.endTime &&
+    currentTime >= latestActivity.endTime + Number(breakMinutes) * 60;
+  const reminderKind = params.get("intelligentReminder") || snoozedReminder ||
+    (pauseReminderDue ? "break-resume" : null);
+  const showReminder = Boolean(settings?.intelligentNotificationsEnabled) &&
+    (reminderKind === "service-end" ||
+      (reminderKind === "break" && !isPaused) ||
+      (reminderKind === "break-resume" && isPaused));
 
-  const setCurrentTime = React.useState(now())[1];
   // We force re-rendering every X sec to update timers
   React.useEffect(() => {
-    setInterval(() => setCurrentTime(now()), 30000);
+    const interval = setInterval(() => setCurrentTime(now()), 30000);
+    return () => {
+      clearInterval(interval);
+      clearTimeout(snoozeTimeout.current);
+    };
   }, []);
 
   const beginBreak = async () => {
@@ -64,9 +87,39 @@ export function CurrentActivity({
     }
   };
 
+  function finishWork(endTime) {
+    openEndMissionModal({
+      mission: currentMission,
+      team: currentTeam,
+      missionEndTime: endTime,
+      latestActivityEndOrStartTime:
+        latestActivity.endTime || latestActivity.startTime
+    });
+  }
+
+  function handleReminder(action) {
+    params.delete("intelligentReminder");
+    params.delete("action");
+    history.replace({ ...location, search: params.toString() });
+    setSnoozedReminder(null);
+    clearTimeout(snoozeTimeout.current);
+    if (reminderKind === "break-resume") setDismissedPause(latestActivity.endTime);
+    if (action === "confirm" && reminderKind === "break") beginBreakIfPossible();
+    if (action === "confirm" && reminderKind === "service-end") finishWork(now());
+    if ((action === "done" && reminderKind !== "break") ||
+        (action === "later" && reminderKind === "break")) {
+      snoozeTimeout.current = setTimeout(() => setSnoozedReminder(reminderKind), 600000);
+    }
+  }
+
   return (
     <>
       <TokrizeHeader forceMobile />
+      <IntelligentReminderGate
+        open={showReminder}
+        kind={reminderKind}
+        onClose={handleReminder}
+      />
       <CurrentActivityOverview
         currentDayStart={currentMission.startTime}
         currentMission={currentMission}
@@ -106,15 +159,7 @@ export function CurrentActivity({
                 })
               ])
         }
-        endMission={endTime => {
-          openEndMissionModal({
-            mission: currentMission,
-            team: currentTeam,
-            missionEndTime: endTime,
-            latestActivityEndOrStartTime:
-              latestActivity.endTime || latestActivity.startTime
-          });
-        }}
+        endMission={finishWork}
         requireVehicle={!currentMission.vehicle}
         company={currentMission.company}
       />

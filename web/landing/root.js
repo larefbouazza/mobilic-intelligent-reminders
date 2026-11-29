@@ -3,9 +3,7 @@ import { TokrizeHeader } from "../common/Header";
 import { Footer } from "./footer";
 import { WebinarListSection } from "./sections/WebinarListSection";
 import { IntroSection } from "./sections/IntroSection";
-import { TalkingAboutUsSection } from "./sections/TalkingAboutUsSection";
 import { usePageTitle } from "../common/UsePageTitle";
-import { VideoSection } from "./sections/VideoSection";
 import { Main } from "../common/semantics/Main";
 import { AdminSection } from "./sections/AdminSection";
 import { SoftwareSection } from "./sections/SoftwareSection";
@@ -17,13 +15,9 @@ export const Landing = () => {
       <TokrizeHeader />
       <Main maxWidth={false}>
         <IntroSection />
-        <VideoSection />
         <AdminSection />
         <SoftwareSection />
         {process.env.REACT_APP_FETCH_WEBINARS && <WebinarListSection />}
-        <TalkingAboutUsSection
-          grayBackground={process.env.REACT_APP_FETCH_WEBINARS}
-        />
       </Main>
       <Footer />
     </>
