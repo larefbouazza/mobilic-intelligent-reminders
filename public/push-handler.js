@@ -27,7 +27,12 @@ self.addEventListener("push", function (event) {
   // Intelligent reminders may provide OS-level actions. Existing campaign
   // payloads remain unchanged because actions are optional.
   var pushActions = payload.actions || (payload.data && payload.data.actions);
-  if (Array.isArray(pushActions)) options.actions = pushActions;
+  if (Array.isArray(pushActions)) {
+    options.actions = pushActions;
+    // Keep the action map in notification.data so notificationclick can
+    // resolve the pressed icon to its safe Mobilic deep link.
+    options.data.actions = pushActions;
+  }
   if (payload.data && payload.data.url) options.data.url = payload.data.url;
 
   event.waitUntil(self.registration.showNotification(title, options));

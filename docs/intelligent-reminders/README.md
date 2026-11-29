@@ -2,7 +2,7 @@
 
 The frontend part of the experimental reminder feature is opt-in and off by
 default. It adds company-admin settings, a preventive-alert audit panel, and
-optional Web Push actions. Existing Mobilic activity and authentication flows
+three optional Web Push actions with icons for each worker reminder. Existing Mobilic activity and authentication flows
 remain the source of truth.
 
 ## Validate locally
@@ -26,6 +26,9 @@ the equivalent validation.
 - The feature flag is false by default.
 - The browser notification opens a normal Mobilic deep link; it does not run a
   mutation from the lock screen.
+- Break reminders expose three icon actions: start the break, remind later, or
+  confirm that the break was already taken. Android and iOS may render the
+  icon/title arrangement slightly differently.
 - The driver-safety notice is included in reminder payloads.
 - No push secret, token, employee data, or production URL belongs in Git.
 
