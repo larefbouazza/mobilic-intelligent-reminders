@@ -27,11 +27,11 @@ export function Footer({ withFollow = true }) {
         bottomItems={[
           {
             text: "Sécurité",
-            linkProps: { to: "security-accreditation" }
+            linkProps: { to: "/security-accreditation" }
           },
           {
             text: "Configuration requise",
-            linkProps: { to: "compatibility" }
+            linkProps: { to: "/compatibility" }
           },
           {
             text: "CGU",
@@ -39,11 +39,11 @@ export function Footer({ withFollow = true }) {
           },
           {
             text: "Données personnelles",
-            linkProps: { to: "donnees-personnelles" }
+            linkProps: { to: "/donnees-personnelles" }
           },
           {
             text: "Statistiques",
-            linkProps: { to: "stats" }
+            linkProps: { to: "/stats" }
           },
           {
             text: "Documentation API",
