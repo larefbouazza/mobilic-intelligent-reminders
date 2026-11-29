@@ -1,6 +1,6 @@
 import React from "react";
 import { ControllerImage, WorkerImage } from "common/utils/icons";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { usePageTitle } from "../common/UsePageTitle";
 import { RoleCard } from "../common/RoleCard";
 import { RoleSelection } from "../common/RoleSelection";
@@ -8,11 +8,11 @@ import { RegistrationLink } from "../common/RegistrationLink";
 import { Main } from "../common/semantics/Main";
 
 export default function LoginSelection() {
-  usePageTitle("Connexion - Mobilic");
+  usePageTitle("Connexion - Tokrize");
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main style={{ textAlign: "center" }}>
         <RoleSelection title="Se connecter en tant que">
           <RoleCard

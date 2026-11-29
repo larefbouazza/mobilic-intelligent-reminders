@@ -417,8 +417,8 @@ export function EmploymentInfoCard({
                 </Box>
                 <CertificationImage />
                 <ExternalLink
-                  url="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/comment-obtenir-le-certificat-mobilic/"
-                  text="Qu'est-ce que le certificat Mobilic ?"
+                  url="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/comment-obtenir-le-certificat-tokrize/"
+                  text="Qu'est-ce que le certificat Tokrize ?"
                   withIcon
                 />
               </Stack>
@@ -483,7 +483,7 @@ export function EmploymentInfoCard({
                       textButtons: true,
                       title: `Quitter l'entreprise ${employment.company.name}`,
                       content:
-                        "Confirmez-vous l'envoi d'une demande de détachement de votre compte Mobilic à l'entreprise ?",
+                        "Confirmez-vous l'envoi d'une demande de détachement de votre compte Tokrize à l'entreprise ?",
                       handleConfirm: handleDetachmentRequest
                     })
                   }

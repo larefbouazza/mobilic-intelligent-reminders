@@ -51,7 +51,7 @@ export default function UpdateCompanyBusinessTypeModal() {
             modifier le type d'activité pour chaque salarié.
           </p>
           <ExternalLink
-            url="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/gestionnaire-parametrer-mon-entreprise"
+            url="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/gestionnaire-parametrer-mon-entreprise"
             text="À quoi sert cette information ?"
             withIcon
           />

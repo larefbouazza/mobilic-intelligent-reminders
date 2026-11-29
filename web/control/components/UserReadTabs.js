@@ -119,7 +119,7 @@ export function UserReadTabs({ tabs, restoreScroll, ...props }) {
             <Notice
               description={
                 <>
-                  Mobilic a relevé des infractions par défaut, vous pouvez
+                  Tokrize a relevé des infractions par défaut, vous pouvez
                   modifier la sélection au sein de{" "}
                   <span
                     className={classes.linkInfractionTab}

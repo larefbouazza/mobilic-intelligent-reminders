@@ -10,7 +10,7 @@ import { Alert } from "@codegouvfr/react-dsfr/Alert";
 import { useApi } from "common/utils/api";
 import { useStoreSyncedWithLocalStorage } from "common/store/store";
 import { useSnackbarAlerts } from "../common/Snackbar";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Main } from "../common/semantics/Main";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
 import { usePageTitle } from "../common/UsePageTitle";
@@ -21,7 +21,7 @@ import {
 } from "common/utils/apiQueries/impersonation";
 
 export default function ImpersonationSearch() {
-  usePageTitle("Support - Impersonation - Mobilic");
+  usePageTitle("Support - Impersonation - Tokrize");
   const [searchInput, setSearchInput] = React.useState("");
   const [results, setResults] = React.useState([]);
   const [hasMore, setHasMore] = React.useState(false);
@@ -103,7 +103,7 @@ export default function ImpersonationSearch() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           <Container maxWidth="md">

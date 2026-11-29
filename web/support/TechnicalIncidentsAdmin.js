@@ -8,7 +8,7 @@ import { Button } from "@codegouvfr/react-dsfr/Button";
 import { Input } from "@codegouvfr/react-dsfr/Input";
 import { Select } from "@codegouvfr/react-dsfr/Select";
 import { Table } from "@codegouvfr/react-dsfr/Table";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Main } from "../common/semantics/Main";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
 import { usePageTitle } from "../common/UsePageTitle";
@@ -44,7 +44,7 @@ const toDateTimeLocal = seconds => {
 };
 
 export default function TechnicalIncidentsAdmin() {
-  usePageTitle("Support - Dysfonctionnements techniques - Mobilic");
+  usePageTitle("Support - Dysfonctionnements techniques - Tokrize");
   const api = useApi();
   const store = useStoreSyncedWithLocalStorage();
   const history = useHistory();
@@ -288,7 +288,7 @@ export default function TechnicalIncidentsAdmin() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           <Container maxWidth="lg">

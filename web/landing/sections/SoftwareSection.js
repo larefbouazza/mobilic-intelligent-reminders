@@ -6,11 +6,11 @@ import Typography from "@mui/material/Typography";
 import Stack from "@mui/material/Stack";
 import Box from "@mui/material/Box";
 import { LinkButton } from "../../common/LinkButton";
-import { MOBILIC_BLUE } from "common/utils/theme";
+import { TOKRIZE_BLUE } from "common/utils/theme";
 
 const useStyles = makeStyles((theme) => ({
   highlightedText: {
-    color: MOBILIC_BLUE,
+    color: TOKRIZE_BLUE,
   },
 }));
 
@@ -26,7 +26,7 @@ export function SoftwareSection() {
             <span className={classes.highlightedText}>
               éditeur de logiciels
             </span>
-            , pourquoi m’interconnecter avec l’API Mobilic ?
+            , comment intégrer Tokrize Temps Pro à mon organisation ?
           </Typography>
           <Box>
             <ul>
@@ -42,11 +42,11 @@ export function SoftwareSection() {
           <LinkButton
             priority="primary"
             size="medium"
-            to="https://developers.mobilic.beta.gouv.fr/"
+            to="/resources/home"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Découvrir l’API
+            Découvrir les fonctions
           </LinkButton>
         </Stack>
       </InnerContainer>

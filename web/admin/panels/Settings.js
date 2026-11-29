@@ -115,7 +115,7 @@ export default function SettingAdmin({ company }) {
             name="requireExpenditures"
             label="Saisie des frais"
             value={adminStore.settings.requireExpenditures}
-            description="La gestion des frais de déplacement se fait dans Mobilic. Les travailleurs mobiles saisissent leurs frais en fin de mission et ceux-ci sont rendus visibles pour le gestionnaire (et présents dans les exports des données d'activité)."
+            description="La gestion des frais de déplacement se fait dans Tokrize. Les travailleurs mobiles saisissent leurs frais en fin de mission et ceux-ci sont rendus visibles pour le gestionnaire (et présents dans les exports des données d'activité)."
             submitSettingChange={submitSettingChange}
           />
         </ListItem>

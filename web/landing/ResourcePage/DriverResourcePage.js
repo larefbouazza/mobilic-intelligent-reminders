@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Footer } from "../footer";
 import { PaperContainerTitle } from "../../common/PaperContainer";
 import { DriverVideoSection } from "./DriverVideoSection";
@@ -15,12 +15,12 @@ import { usePageTitle } from "../../common/UsePageTitle";
 import { Main } from "../../common/semantics/Main";
 
 export function DriverResourcePage() {
-  usePageTitle("Documentation Travailleur Mobile - Mobilic");
+  usePageTitle("Documentation Travailleur Mobile - Tokrize");
   const classes = resourcePagesClasses();
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false} sx={{ marginBottom: 4 }}>
         <Container
           className={`${classes.container} ${classes.whiteSection}`}
@@ -45,7 +45,7 @@ export function DriverResourcePage() {
               Je suis travailleur mobile
             </PaperContainerTitle>
             <Typography variant={"h3"} className={classes.resourceSubtitle}>
-              Je souhaite apprendre à utiliser Mobilic
+              Je souhaite apprendre à utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item xs={12} sm={6}>

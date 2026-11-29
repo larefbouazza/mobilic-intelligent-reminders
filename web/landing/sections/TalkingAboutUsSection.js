@@ -68,7 +68,7 @@ export function TalkingAboutUsSection({ grayBackground }) {
   const PRESS_ARTICLES = [
     {
       imageComponent: HubInstituteImage,
-      link: "https://hubinstitute.com/Videos/stage-2-mobilic-rendre-clairs-et-accessibles-les-droits-des-chauffeurs-routiers",
+      link: "https://hubinstitute.com/Videos/stage-2-tokrize-rendre-clairs-et-accessibles-les-droits-des-chauffeurs-routiers",
       buttonLabel: "Voir la vidéo",
       matomoTag: "hub-institute",
     },
@@ -85,18 +85,18 @@ export function TalkingAboutUsSection({ grayBackground }) {
     },
     {
       imageComponent: FlottesAutomobilesImage,
-      link: "https://www.flotauto.com/transport-leger-demenagement-lic-mobilic-20210930.html",
+      link: "https://www.flotauto.com/transport-leger-demenagement-lic-tokrize-20210930.html",
       matomoTag: "flottes-automobiles",
     },
     {
       imageComponent: RadioSupplyChainImage,
-      link: "https://www.radiosupplychain.fr/podcasts/reportage-mobilic/",
+      link: "https://www.radiosupplychain.fr/podcasts/reportage-tokrize/",
       buttonLabel: "Ecouter l'entretien",
       matomoTag: "radio-supply-chain",
     },
     {
       imageComponent: AxecImage,
-      link: "https://www.linkedin.com/pulse/mobilic-ou-la-fin-du-petit-menteur-marc-bougaut/?trackingId=mDlGzBwMsikJJNPh2GI1yg%3D%3D",
+      link: "https://www.linkedin.com/pulse/tokrize-ou-la-fin-du-petit-menteur-marc-bougaut/?trackingId=mDlGzBwMsikJJNPh2GI1yg%3D%3D",
       matomoTag: "axec-image",
     }
   ];
@@ -113,7 +113,7 @@ export function TalkingAboutUsSection({ grayBackground }) {
       imageComponent: VirImage,
       sentence: (
         <span>
-          « Nous n'utilisons plus que Mobilic pour le suivi du temps de travail.
+          « Nous n'utilisons plus que Tokrize pour le suivi du temps de travail.
           Nos collaborateurs l'ont adopté sans difficulté. »<br />
           <br />
         </span>
@@ -161,7 +161,7 @@ export function TalkingAboutUsSection({ grayBackground }) {
       <InnerContainer>
         <Stack direction="column" rowGap={4}>
           <Typography variant={"h3"} component="h2">
-            Ils parlent de Mobilic
+            Ils parlent de Tokrize
           </Typography>
           <Stack direction="column" rowGap={3}>
             <Typography component="h3" className={classes.subTitle}>

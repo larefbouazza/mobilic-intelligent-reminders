@@ -52,7 +52,7 @@ export default function CertificateFriseBadges({
             {isCertified ? (
               <>
                 {companyWithInfo?.name || "Votre entreprise"} est certifiée{" "}
-                <b>{frenchMedalLabel}</b> sur Mobilic !
+                <b>{frenchMedalLabel}</b> sur Tokrize !
               </>
             ) : (
               <>
@@ -76,8 +76,8 @@ export default function CertificateFriseBadges({
         {Object.keys(CERTIFICATE_LEVELS).map(m => renderBadge(m, medal === m))}
       </Stack>
       <ExternalLink
-        url="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/comment-obtenir-le-certificat-mobilic/"
-        text="Qu'est-ce que le certificat Mobilic ?"
+        url="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/comment-obtenir-le-certificat-tokrize/"
+        text="Qu'est-ce que le certificat Tokrize ?"
         withIcon
       />
     </Stack>

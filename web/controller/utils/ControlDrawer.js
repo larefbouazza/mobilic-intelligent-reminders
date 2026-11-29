@@ -20,7 +20,7 @@ export function ControlDrawer({
   React.useEffect(() => {
     if (isOpen && controlId) {
       const previousTitle = document.title;
-      document.title = `Contrôle #${controlId} - Mobilic`;
+      document.title = `Contrôle #${controlId} - Tokrize`;
       return () => (document.title = previousTitle);
     }
   }, [isOpen, controlId]);

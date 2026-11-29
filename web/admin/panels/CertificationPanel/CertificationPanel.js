@@ -97,7 +97,7 @@ export default function CertificationPanel() {
             )}
             <Notice
               type="warning"
-              description="Attention, le certificat Mobilic n'est en aucun cas un gage de respect total de la réglementation par l'entreprise. Il n'atteste que de la bonne utilisation de l'outil de suivi du temps de travail."
+              description="Attention, le certificat Tokrize n'est en aucun cas un gage de respect total de la réglementation par l'entreprise. Il n'atteste que de la bonne utilisation de l'outil de suivi du temps de travail."
               isFullWidth={true}
               sx={{
                 textAlign: "justify"

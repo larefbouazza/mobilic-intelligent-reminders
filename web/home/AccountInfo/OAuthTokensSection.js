@@ -108,7 +108,7 @@ export function OAuthTokenSection() {
       <Grid container>
         <Grid item xs={6}>
           <Typography className={classes.mainTitle} variant="h4" component="h2">
-            Mon API Mobilic
+            Mon API Tokrize
           </Typography>
         </Grid>
         {!newTokenSectionVisible && (

@@ -7,7 +7,7 @@ import { WarningBadge } from "../../../common/WarningBadge";
 import { frenchFormatDateStringOrTimeStamp } from "common/utils/time";
 import {
   formatLastActiveDate,
-  NEVER_USED_MOBILIC_LABEL
+  NEVER_USED_TOKRIZE_LABEL
 } from "common/utils/employeeStatus";
 
 const useStyles = makeStyles(() => ({
@@ -42,7 +42,7 @@ const EmployeeStatusBadge = ({ isDetached, isInactive, lastActiveAt, endDate, is
   }
   if (lastActiveAt === null) {
     return (
-      <Tooltip title={NEVER_USED_MOBILIC_LABEL}>
+      <Tooltip title={NEVER_USED_TOKRIZE_LABEL}>
         <WarningBadge className={classes.badgeCursor}>
           {"inactif".toUpperCase()}
         </WarningBadge>

@@ -23,7 +23,6 @@ import orderBy from "lodash/orderBy";
 import maxBy from "lodash/maxBy";
 import { LoadingButton } from "common/components/LoadingButton";
 import BackgroundImage from "common/assets/images/landing-hero-vertical-without-text-logo.svg";
-import LogoWithText from "common/assets/images/mobilic-logo-white-with-text.svg";
 import { shouldDisplayEmployeeSocialImpactSurveyOnMainPage } from "common/utils/surveys";
 import { usePageTitle } from "../../common/UsePageTitle";
 import { useNewMissionFunnel } from "../../common/hooks/useNewMissionFunnel";
@@ -32,7 +31,7 @@ import { WarningBreaks } from "../components/WarningBreaks";
 import { useEnoughBreak } from "../../common/useEnoughBreak";
 import Stack from "@mui/material/Stack";
 import { Notifications } from "../components/notifications/Notifications";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Button } from "@codegouvfr/react-dsfr/Button";
 import { fr } from "@codegouvfr/react-dsfr";
 import { WarningRealTimeEntry } from "../components/WarningRealTimeEntry";
@@ -113,7 +112,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export function BeforeWork({ openHistory, missions }) {
-  usePageTitle("Saisie Temps - Mobilic");
+  usePageTitle("Saisie Temps - Tokrize");
   const modals = useModals();
   const store = useStoreSyncedWithLocalStorage();
   const { openHolidaysModal } = useHolidays();
@@ -149,7 +148,7 @@ export function BeforeWork({ openHistory, missions }) {
     2,
     "0"
   )}-${String(clock.getDate()).padStart(2, "0")}`;
-  const startDismissKey = `mobilic-intelligent-start-dismissed:${userId}:${dateKey}`;
+  const startDismissKey = `tokrize-intelligent-start-dismissed:${userId}:${dateKey}`;
   const startReminderOpen =
     Boolean(intelligentSettings.intelligentNotificationsEnabled) &&
     !startReminderDismissed &&
@@ -227,7 +226,7 @@ export function BeforeWork({ openHistory, missions }) {
           onEnterNewHolidayFunnel();
         }}
       />
-      <MobilicHeader forceMobile />
+      <TokrizeHeader forceMobile />
       <PushNotificationBanner />
       <Box sx={{ display: "grid", alignItems: "start" }}>
         {shouldShowBreaksWarning && (
@@ -251,7 +250,19 @@ export function BeforeWork({ openHistory, missions }) {
         justifyContent="space-between"
       >
         <Box flexGrow={1} pt={10}>
-          <img alt="mobilic-logo-text" src={LogoWithText} width={117} />
+          <Typography
+            component="div"
+            sx={{
+              color: "white",
+              fontSize: "1.35rem",
+              fontWeight: 700,
+              letterSpacing: "0.04em",
+              lineHeight: 1.1,
+              textAlign: "center",
+            }}
+          >
+            TOKRIZE<br />TEMPS PRO
+          </Typography>
         </Box>
         <Stack direction="column" rowGap={2} alignItems="center">
           <Button

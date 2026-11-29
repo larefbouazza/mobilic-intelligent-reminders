@@ -10,7 +10,7 @@ import { useSnackbarAlerts } from "../../../common/Snackbar";
 import { prettyFormatDayHour, CONTROL_HISTORY_DEPTH } from "common/utils/time";
 import { useLoadingScreen } from "common/utils/loading";
 import Typography from "@mui/material/Typography";
-import { MobilicHeader } from "../../../common/Header";
+import { TokrizeHeader } from "../../../common/Header";
 import { CONTROL_TYPES } from "../../utils/useReadControlData";
 import { usePageTitle } from "../../../common/UsePageTitle";
 import Notice from "../../../common/Notice";
@@ -50,7 +50,7 @@ const useStyles = makeStyles((theme) => ({
   }
 }));
 export function ControllerScanQRCode() {
-  usePageTitle("Scan QRCode - Mobilic");
+  usePageTitle("Scan QRCode - Tokrize");
   const classes = useStyles();
   const api = useApi();
   const theme = useTheme();
@@ -136,13 +136,13 @@ export function ControllerScanQRCode() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         className={`${classes.container} ${classes.whiteSection}`}
         maxWidth="xl"
       >
         <ControllerBackButton label="Accueil" route="/home" />
-        <h3 className={classes.titleScan}>Scannez un QR Code Mobilic</h3>
+        <h3 className={classes.titleScan}>Scannez un QR Code Tokrize</h3>
         <Typography>
           Afin d'accéder à l'historique du salarié ({CONTROL_HISTORY_DEPTH}{" "}
           jours), positionnez son QR Code dans le cadre.
@@ -206,7 +206,7 @@ export function ControllerScanQRCode() {
           <a
             className="fr-link fr-link--icon-right fr-fi-external-link-line"
             target="_blank"
-            href="https://faq.mobilic.beta.gouv.fr/securite-et-confidentialite-des-donnees/modalites-de-controle"
+            href="https://tokrize.com/securite-et-confidentialite-des-donnees/modalites-de-controle"
             rel="noopener noreferrer"
           >
             Le salarié ne trouve pas son QR Code ?

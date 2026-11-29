@@ -1,7 +1,7 @@
 import React from "react";
 import { Notice } from "@codegouvfr/react-dsfr/Notice";
 
-const DISMISSED_STORAGE_KEY_PREFIX = "mobilic.warningBreaks.dismissed.";
+const DISMISSED_STORAGE_KEY_PREFIX = "tokrize.warningBreaks.dismissed.";
 
 export const WarningBreaks = ({ dismissKey }) => {
   const storageKey = `${DISMISSED_STORAGE_KEY_PREFIX}${dismissKey}`;
@@ -26,7 +26,7 @@ export const WarningBreaks = ({ dismissKey }) => {
       title="Pensez à respecter le temps de pause obligatoire lors de votre prochaine mission afin de respecter la réglementation !"
       link={{
         linkProps: {
-          href: "https://mobilic.beta.gouv.fr/resources/regulations?regle=pause-et-repos-quotidiens",
+          href: "https://tokrize.com/resources/regulations?regle=pause-et-repos-quotidiens",
           style: {
             display: "flex",
             alignItems: "center",

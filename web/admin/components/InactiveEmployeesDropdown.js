@@ -159,7 +159,7 @@ export function InactiveEmployeesDropdown({
       size="small"
       menuWidth={inactiveEmployees.length > 0 ? 314 : undefined}
       maxHeight={220}
-      emptyMessage="Tous vos salariés ont utilisé Mobilic"
+      emptyMessage="Tous vos salariés ont utilisé Tokrize"
       renderItem={renderEmployeeItem}
       onOpenChange={setIsOpen}
       defaultOpen={defaultOpen}

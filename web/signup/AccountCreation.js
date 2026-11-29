@@ -28,7 +28,7 @@ import GenderSelect from "../common/GenderSelect";
 import { USER_SIGNUP_MUTATION } from "common/utils/apiQueries/loginSignup";
 
 export function AccountCreation({ employeeInvite, isAdmin }) {
-  usePageTitle("Création de compte - Mobilic");
+  usePageTitle("Création de compte - Tokrize");
   const api = useApi();
   const history = useHistory();
   const store = useStoreSyncedWithLocalStorage();
@@ -297,7 +297,7 @@ export function AccountCreation({ employeeInvite, isAdmin }) {
                             label="Numéro de téléphone professionel"
                           />
                           <Notice
-                            description="Cette information pourra être utilisée par l’équipe Mobilic
+                            description="Cette information pourra être utilisée par l’équipe Tokrize
                   pour vous contacter à des fins d’aide à la prise en main."
                             sx={{ marginBottom: 3 }}
                           />
@@ -336,7 +336,7 @@ export function AccountCreation({ employeeInvite, isAdmin }) {
                             options={[
                               {
                                 label:
-                                  "En cochant cette case, j'accepte que mon adresse e-mail soit utilisée pour m'envoyer la lettre d'information Mobilic et pour me contacter en cas de besoin d'assistance technique.",
+                                  "En cochant cette case, j'accepte que mon adresse e-mail soit utilisée pour m'envoyer la lettre d'information Tokrize et pour me contacter en cas de besoin d'assistance technique.",
                                 nativeInputProps: {
                                   value: subscribeToNewsletter,
                                   onChange: () =>

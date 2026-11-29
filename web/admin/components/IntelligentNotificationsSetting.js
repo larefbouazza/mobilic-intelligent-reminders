@@ -82,7 +82,7 @@ export default function IntelligentNotificationsSetting({
         name="intelligentNotificationsEnabled"
         label="Notifications et rappels intelligents"
         value={Boolean(enabled)}
-        description="Prototype désactivé par défaut : les rappels proposent une action et n'enregistrent jamais une activité à la place du salarié. Les seuils réglementaires restent ceux de Mobilic."
+        description="Prototype désactivé par défaut : les rappels proposent une action et n'enregistrent jamais une activité à la place du salarié. Les seuils réglementaires restent ceux de Tokrize."
         submitSettingChange={submitSettingChange}
       />
       {enabled && (

@@ -48,7 +48,7 @@ export default function AlertEmailNotActivated({ email }) {
         <>
           <Typography>
             Un email d'activation vous a été envoyé à l'adresse ci-dessus.
-            L'activation est nécessaire pour accéder aux services Mobilic.
+            L'activation est nécessaire pour accéder aux services Tokrize.
           </Typography>
           <List disablePadding>
             <ListItem disableGutters dense className={classes.emailCheckItem}>
@@ -67,7 +67,7 @@ export default function AlertEmailNotActivated({ email }) {
               <ListItemIcon className={classes.emailCheckIcon}>
                 <Emoji emoji="👉" ariaLabel="Information" />
               </ListItemIcon>
-              <ListItemText primary="Pour recevoir nos emails sans encombre, vous pouvez ajouter nepasrepondre@mobilic.beta.gouv.fr à votre liste de contacts" />
+              <ListItemText primary="Pour recevoir nos emails sans encombre, ajoutez bouazzalaref@gmail.com à votre liste de contacts" />
             </ListItem>
             <ListItem disableGutters dense className={classes.emailCheckItem}>
               <ListItemIcon className={classes.emailCheckIcon}>

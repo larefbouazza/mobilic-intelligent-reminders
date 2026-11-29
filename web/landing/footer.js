@@ -1,7 +1,6 @@
 import React from "react";
 import { Footer as DSFooter } from "@codegouvfr/react-dsfr/Footer";
 import { Follow } from "./follow";
-import { CGU_EXTERNAL_URL, CGU_API_EXTERNAL_URL } from "./cgu";
 import { DSFR_BRAND_TOP } from "../common/Header";
 
 export function Footer({ withFollow = true }) {
@@ -12,30 +11,16 @@ export function Footer({ withFollow = true }) {
         brandTop={DSFR_BRAND_TOP}
         homeLinkProps={{
           to: "/",
-          title: "Accueil - Mobilic"
+          title: "Accueil - Tokrize Temps Pro"
         }}
         accessibility="non compliant"
         accessibilityLinkProps={{ to: "/accessibility" }}
         contentDescription={
           <>
-            Mobilic est un service porté par{" "}
-            <a
-              href="https://beta.gouv.fr/incubateurs/mtes.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ textDecoration: "underline" }}
-            >
-              La Fabrique Numérique de l'Écologie (MTE-MCT)
-            </a>{" "}
-            et sponsorisé par la <span style={{ fontWeight: "bold" }}>Direction générale des infrastructures, des
-            transports et des mobilités.</span>
+            Tokrize Temps Pro est une solution indépendante de suivi du temps
+            de travail, des pauses et des équipes mobiles.
           </>
         }
-        operatorLogo={{
-          alt: "Fabrique du numérique",
-          imgUrl: "https://beta.gouv.fr/img/incubators/logo_fabnum_mtes.png",
-          orientation: "horizontal"
-        }}
         termsLinkProps={{
           to: "/legal-notices"
         }}
@@ -50,19 +35,7 @@ export function Footer({ withFollow = true }) {
           },
           {
             text: "CGU",
-            linkProps: {
-              to: CGU_EXTERNAL_URL,
-              target: "_blank",
-              rel: "noopener noreferrer"
-            }
-          },
-          {
-            text: "CGU API",
-            linkProps: {
-              to: CGU_API_EXTERNAL_URL,
-              target: "_blank",
-              rel: "noopener noreferrer"
-            }
+            linkProps: { to: "/legal-notices" }
           },
           {
             text: "Données personnelles",
@@ -74,20 +47,16 @@ export function Footer({ withFollow = true }) {
           },
           {
             text: "Documentation API",
-            linkProps: {
-              to: "https://developers.mobilic.beta.gouv.fr",
-              target: "_blank",
-              rel: "noopener noreferrer"
-            }
+            linkProps: { to: "/legal-notices" }
           }
         ]}
-        domains={["ecologie.gouv.fr", "service-public.fr", "beta.gouv.fr"]}
+        domains={["tokrize.com"]}
         license={
           <>
             Sauf mention explicite de propriété intellectuelle détenue par des
             tiers, les contenus de ce site sont proposés sous{" "}
             <a
-              href="https://github.com/MTES-MCT/mobilic/blob/master/LICENSE.txt"
+              href="https://github.com/larefbouazza/tokrize-intelligent-reminders/blob/main/LICENSE.txt"
               target="_blank"
               rel="noopener noreferrer"
             >

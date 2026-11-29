@@ -37,7 +37,7 @@ const getCompaniesText = companiesName => {
 };
 
 export function Complete({ type }) {
-  usePageTitle("Inscription - Mobilic");
+  usePageTitle("Inscription - Tokrize");
   const classes = useStyles();
 
   const store = useStoreSyncedWithLocalStorage();
@@ -75,7 +75,7 @@ export function Complete({ type }) {
           Offrez-vous une formation gratuite de 45 minutes !
         </Typography>
         <Typography>
-          <b>Apprenez à maîtriser Mobilic</b> grâce à un accompagnement
+          <b>Apprenez à maîtriser Tokrize</b> grâce à un accompagnement
           personnalisé et <b>gagnez du temps</b>&nbsp;: formation à la mise en
           place, démonstration et réponse à toutes vos questions !
         </Typography>

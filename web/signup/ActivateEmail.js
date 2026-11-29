@@ -15,7 +15,7 @@ import { getFallbackRoute } from "../common/routes";
 import { ACTIVATE_EMAIL_MUTATION } from "common/utils/apiQueries/loginSignup";
 
 export function ActivateEmail() {
-  usePageTitle("Confirmation Courriel - Mobilic");
+  usePageTitle("Confirmation Courriel - Tokrize");
   const location = useLocation();
   const api = useApi();
   const store = useStoreSyncedWithLocalStorage();

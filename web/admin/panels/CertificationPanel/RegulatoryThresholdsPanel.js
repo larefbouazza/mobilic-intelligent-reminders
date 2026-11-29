@@ -46,7 +46,7 @@ function NoRegulatoryDataMessage() {
         <p className={cx(fr.cx("fr-text--bold", "fr-mb-1w"))}>Suggestions :</p>
         <ul className={cx(fr.cx("fr-mb-0"))} style={{ textAlign: "justify" }}>
           <li>Vérifiez que des activités ont été saisies</li>
-          <li>Assurez-vous que les salariés ont bien utilisé Mobilic</li>
+          <li>Assurez-vous que les salariés ont bien utilisé Tokrize</li>
           <li>
             Les calculs réglementaires peuvent prendre quelques minutes à être
             générés

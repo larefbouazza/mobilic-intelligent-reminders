@@ -196,7 +196,7 @@ export function ControllerControlBottomMenu({
                     classes.badgeIcon
                   )}
                 ></i>
-                Remis au conducteur (via Mobilic)
+                Remis au conducteur (via Tokrize)
               </Badge>
             )}
 

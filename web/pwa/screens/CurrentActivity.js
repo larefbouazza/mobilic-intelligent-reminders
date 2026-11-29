@@ -10,7 +10,7 @@ import { Button } from "@codegouvfr/react-dsfr/Button";
 import { useModals } from "common/utils/modals";
 import { missionLastLessThanAMinute } from "common/utils/mission";
 import Notice from "../../common/Notice";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 
 export function CurrentActivity({
   latestActivity,
@@ -66,7 +66,7 @@ export function CurrentActivity({
 
   return (
     <>
-      <MobilicHeader forceMobile />
+      <TokrizeHeader forceMobile />
       <CurrentActivityOverview
         currentDayStart={currentMission.startTime}
         currentMission={currentMission}

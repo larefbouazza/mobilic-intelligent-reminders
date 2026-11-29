@@ -1,7 +1,7 @@
 import React from "react";
 import { useLocation } from "react-router-dom";
 import { useApi } from "common/utils/api";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import { useLoadingScreen } from "common/utils/loading";
@@ -61,7 +61,7 @@ export function getTabs(alertNumber) {
 }
 
 export function UserRead() {
-  usePageTitle("Historique - Mobilic");
+  usePageTitle("Historique - Tokrize");
   const location = useLocation();
   const api = useApi();
   const withLoadingScreen = useLoadingScreen();
@@ -221,7 +221,7 @@ export function UserRead() {
   const TABS = getTabs(alertNumber);
 
   return [
-    <MobilicHeader key={0} disableMenu />,
+    <TokrizeHeader key={0} disableMenu />,
     error ? (
       <Container key={1}>
         <Typography align="center" color="error">

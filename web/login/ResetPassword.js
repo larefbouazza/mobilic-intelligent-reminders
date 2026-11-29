@@ -11,7 +11,7 @@ import { graphQLErrorMatchesCode } from "common/utils/errors";
 import {jwtDecode} from "jwt-decode";
 import Grid from "@mui/material/Grid";
 import { useLoadingScreen } from "common/utils/loading";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { useSnackbarAlerts } from "../common/Snackbar";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
 import { EmailField } from "../common/EmailField";
@@ -39,7 +39,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export function ResetPassword() {
-  usePageTitle("Réinitaliser Mot de Passe - Mobilic");
+  usePageTitle("Réinitaliser Mot de Passe - Tokrize");
   const store = useStoreSyncedWithLocalStorage();
   const api = useApi();
   const location = useLocation();
@@ -119,7 +119,7 @@ export function ResetPassword() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           {tokenError ? (
@@ -200,7 +200,7 @@ export function ResetPassword() {
 }
 
 export function RequestResetPassword() {
-  usePageTitle("Réinitialiser Mot de Passe - Mobilic");
+  usePageTitle("Réinitialiser Mot de Passe - Tokrize");
   const classes = useStyles();
   const api = useApi();
   const alerts = useSnackbarAlerts();
@@ -232,14 +232,14 @@ export function RequestResetPassword() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           <Container className="centered" maxWidth="sm">
             {didSubmitForm ? (
               <Typography className={classes.submitText}>
                 Si l'adresse email <strong>{email}</strong> correspond à un
-                compte Mobilic vous allez y recevoir un email pour réinitialiser
+                compte Tokrize vous allez y recevoir un email pour réinitialiser
                 votre mot de passe.
               </Typography>
             ) : (
@@ -255,7 +255,7 @@ export function RequestResetPassword() {
                   <Typography className={classes.introText}>
                     Pour réinitialiser votre mot de passe veuillez entrer
                     l'adresse email avec laquelle vous vous êtes inscrit sur
-                    Mobilic.
+                    Tokrize.
                   </Typography>
                   <EmailField
                     required

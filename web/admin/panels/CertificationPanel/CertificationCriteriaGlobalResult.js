@@ -125,7 +125,7 @@ export default function CertificationCriteriaGlobalResult({ companyWithInfo }) {
       <Grid item xs={12} md={6}>
         {(failureCriterias.length > 0 || succeededCriterias.length > 0) && (
           <Typography className={classes.caption}>
-            Critères liés à votre utilisation de Mobilic
+            Critères liés à votre utilisation de Tokrize
           </Typography>
         )}
         {failureCriterias.length > 0 && (
@@ -174,7 +174,7 @@ export default function CertificationCriteriaGlobalResult({ companyWithInfo }) {
     </Grid>,
     <Typography key={6} mt={2}>
       <Link
-        href="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/comment-obtenir-le-certificat-mobilic#les-criteres-dobtention-du-certificat"
+        href="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/comment-obtenir-le-certificat-tokrize#les-criteres-dobtention-du-certificat"
         target="_blank"
         rel="noopener noreferrer"
       >

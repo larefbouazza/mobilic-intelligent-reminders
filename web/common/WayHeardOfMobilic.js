@@ -6,7 +6,7 @@ import { MandatorySuffix } from "./forms/MandatorySuffix";
 export const WAY_HEARD_OF_MOBILIC_CHOICES = [
   {
     value: "MAIL_MOBILIC",
-    label: "Courriel de l'équipe Mobilic"
+    label: "Courriel de l'équipe Tokrize"
   },
   {
     value: "DURING_CONTROL",
@@ -87,7 +87,7 @@ export function WayHeardOfMobilic({
       <RadioButtons
         legend={
           <>
-            Comment avez-vous connu Mobilic ? <MandatorySuffix />
+            Comment avez-vous connu Tokrize ? <MandatorySuffix />
           </>
         }
         options={[

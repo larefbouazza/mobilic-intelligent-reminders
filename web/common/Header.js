@@ -24,7 +24,7 @@ import { useModals } from "common/utils/modals";
 import { useStoreMissions } from "common/store/contextMissions";
 import { Header } from "@codegouvfr/react-dsfr/Header";
 import { Select } from "@codegouvfr/react-dsfr/Select";
-import MobilicLogoWithText from "common/assets/images/mobilic-logo-with-text.svg";
+import TokrizeLogo from "common/assets/images/tokrize-logo.svg";
 import { useIsWidthDown } from "common/utils/useWidth";
 import { useNewMissionFunnel } from "./hooks/useNewMissionFunnel";
 import { pluralizeEntrepriseLabel } from "common/utils/pluralize";
@@ -417,7 +417,7 @@ const quickAccessItemsPublic = [
   {
     iconId: 'fr-icon-mail-line',
     linkProps: {
-      href: "mailto:contact@mobilic.beta.gouv.fr",
+      href: "mailto:contact@tokrize.com",
     },
     text: 'Nous contacter',
   },
@@ -439,14 +439,14 @@ const quickAccessItemsPublic = [
   }
 ];
 
-export const DSFR_BRAND_TOP = <>MINISTÈRE DES<br />TRANSPORTS</>;
+export const DSFR_BRAND_TOP = <>TOKRIZE<br />TEMPS PRO</>;
 
 const commonHeaderProps = {
   brandTop: DSFR_BRAND_TOP,
   operatorLogo: {
-    alt: 'Mobilic',
-    imgUrl: MobilicLogoWithText,
-    orientation: 'horizontal'
+    alt: "Tokrize Temps Pro",
+    imgUrl: TokrizeLogo,
+    orientation: "horizontal"
   },
 };
 
@@ -506,7 +506,7 @@ function AppHeader({ disableMenu = false }) {
     },
     {
       linkProps: {
-        to: 'https://faq.mobilic.beta.gouv.fr',
+        to: 'https://tokrize.com',
         target: '_blank',
         rel: 'noopener noreferrer'
       },
@@ -534,12 +534,12 @@ function AppHeader({ disableMenu = false }) {
               {...commonHeaderProps}
               homeLinkProps={{
                 to: homePath,
-                title: 'Accueil - Mobilic Connecté'
+                title: 'Accueil - Tokrize Connecté'
               }}
               id="fr-header-simple-header-connected"
               quickAccessItems={disableMenu ? undefined : quickAccessItemsConnected}
               classes={{
-                root: "mobilic-dsfr-header",
+                root: "tokrize-dsfr-header",
                 toolsLinks: classes.headerToolsLinks,
               }}
             />
@@ -563,7 +563,7 @@ function AppHeader({ disableMenu = false }) {
         {...commonHeaderProps}
         homeLinkProps={{
           to: '/',
-          title: 'Accueil - Mobilic'
+          title: 'Accueil - Tokrize'
         }}
         id="fr-header-simple-header"
         navigation={disableMenu ? undefined : navigation}
@@ -573,7 +573,7 @@ function AppHeader({ disableMenu = false }) {
   }
 }
 
-export function MobilicHeader({ forceMobile = false, disableMenu = false }) {
+export function TokrizeHeader({ forceMobile = false, disableMenu = false }) {
   const store = useStoreSyncedWithLocalStorage();
   const controllerId = store.controllerId();
 

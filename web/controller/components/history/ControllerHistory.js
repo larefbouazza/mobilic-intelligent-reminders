@@ -7,7 +7,7 @@ import {
   startOfMonthAsDate
 } from "common/utils/time";
 import React from "react";
-import { MobilicHeader } from "../../../common/Header";
+import { TokrizeHeader } from "../../../common/Header";
 import { useLoadControls } from "../../utils/loadControls";
 import { ControllerControlDrawer } from "../details/ControllerControlDrawer";
 import { ControlsList } from "../list/ControlsList";
@@ -30,7 +30,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export function ControllerHistory() {
-  usePageTitle("Historique Contrôle - Mobilic");
+  usePageTitle("Historique Contrôle - Tokrize");
   const classes = useStyles();
   const store = useStoreSyncedWithLocalStorage();
   const controllerUserInfo = store.controllerInfo();
@@ -58,7 +58,7 @@ export function ControllerHistory() {
   }, [controlFilters]);
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         className={`${classes.container} ${classes.whiteSection}`}
         maxWidth="xl"

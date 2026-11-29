@@ -1,11 +1,10 @@
 import React from "react";
-import MobilicLogoWithText from "common/assets/images/mobilic-logo-with-text.svg";
 import Box from "@mui/material/Box";
 import { LinkButton } from "./LinkButton";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { useStoreSyncedWithLocalStorage } from "common/store/store";
 import { getFallbackRoute } from "./routes";
-import { MarianneIcon } from "common/utils/icons";
+import TokrizeLogo from "common/assets/images/tokrize-logo.svg";
 
 export function Logos({ leaveSpaceForMenu = true, isMobile = false }) {
   const store = useStoreSyncedWithLocalStorage();
@@ -16,9 +15,7 @@ export function Logos({ leaveSpaceForMenu = true, isMobile = false }) {
       {(leaveSpaceForMenu
         ? shouldDisplayBothLogosAndMenu
         : shouldDisplayBothLogosWithoutMenu) && (
-        <Box mr={isMobile ? 4 : 2}>
-          <MarianneIcon style={{ fontSize: 75 }} />
-        </Box>
+        <Box mr={isMobile ? 4 : 2} aria-hidden="true" />
       )}
       <LinkButton
         to={getFallbackRoute({
@@ -27,7 +24,12 @@ export function Logos({ leaveSpaceForMenu = true, isMobile = false }) {
           companies: store.companies()
         })}
       >
-        <img alt="Mobilic" height={54} width={96} src={MobilicLogoWithText} />
+        <img
+          alt="Tokrize Temps Pro"
+          height={isMobile ? 48 : 54}
+          width={isMobile ? 160 : 180}
+          src={TokrizeLogo}
+        />
       </LinkButton>
     </Box>
   );

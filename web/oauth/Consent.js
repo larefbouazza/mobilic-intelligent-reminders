@@ -71,7 +71,7 @@ export function Consent({ clientName, redirectUri }) {
       <Paper key={1}>
         <Container className="centered" maxWidth="xs">
           <Typography className={classes.title} variant="h3">
-            {actualClientName} souhaite accéder à votre compte Mobilic
+            {actualClientName} souhaite accéder à votre compte Tokrize
           </Typography>
           <Typography>{store.userInfo().email}</Typography>
           <Section>

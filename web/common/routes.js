@@ -67,7 +67,7 @@ const RESOURCES_ROUTE = {
         !!userInfo?.id && !companies?.some(c => c.admin),
       target: "_blank",
       href:
-        "https://faq.mobilic.beta.gouv.fr/je-suis-salarie/quest-ce-que-mobilic"
+        "https://tokrize.com/je-suis-salarie/quest-ce-que-tokrize"
     },
     {
       to: "",
@@ -76,7 +76,7 @@ const RESOURCES_ROUTE = {
         // is not employee (not connected or admin or controller)
         !userInfo?.id || companies?.some(c => c.admin),
       target: "_blank",
-      href: "https://faq.mobilic.beta.gouv.fr/"
+      href: "https://tokrize.com/"
     },
   ]
 };
@@ -312,7 +312,7 @@ export const ROUTES = [
   },
   {
     path: "/sync_employee",
-    label: "Rattachement d'un compte Mobilic",
+    label: "Rattachement d'un compte Tokrize",
     accessible: () => true,
     component: <SyncEmployeeValidation />,
     menuItemFilter: () => false
@@ -544,12 +544,12 @@ export const ROUTES = [
       },
       {
         href:
-          "https://mobilic.gitbook.io/mobilic-faq-dediee-aux-corps-de-controle/",
+          "https://tokrize.gitbook.io/tokrize-faq-dediee-aux-corps-de-controle/",
         target: "_blank",
         label: "Foire aux questions"
       },
       {
-        href: "https://mobilic.gitbook.io/natinf-expliques/",
+        href: "https://tokrize.gitbook.io/natinf-expliques/",
         target: "_blank",
         label: "NATINFS expliqués"
       }

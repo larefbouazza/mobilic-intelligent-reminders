@@ -18,7 +18,7 @@ import {
 } from "common/utils/apiQueries/employments";
 
 export function RedeemInvite() {
-  usePageTitle("Lien d'activation - Mobilic");
+  usePageTitle("Lien d'activation - Tokrize");
   const location = useLocation();
   const withLoadingScreen = useLoadingScreen();
   const api = useApi();

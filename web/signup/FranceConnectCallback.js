@@ -147,7 +147,7 @@ export function FranceConnectCallback() {
     return (
       <FranceConnectErrorDisplay
         errorCode="no_account"
-        errorDescription="Compte Mobilic requis pour continuer"
+        errorDescription="Compte Tokrize requis pour continuer"
         queryParams={queryParams}
         onRedirect={() => {
           const inviteToken = queryParams.get("invite_token");
@@ -164,7 +164,7 @@ export function FranceConnectCallback() {
     return (
       <FranceConnectErrorDisplay
         errorCode="user_already_registered"
-        errorDescription="Utilisateur déjà inscrit sur Mobilic"
+        errorDescription="Utilisateur déjà inscrit sur Tokrize"
         queryParams={queryParams}
       />
     );

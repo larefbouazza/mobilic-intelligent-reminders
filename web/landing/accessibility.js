@@ -12,15 +12,14 @@ export default function Accessibility() {
 }
 
 function AccessibilityDeclaration() {
-  usePageTitle("Déclaration d'accessibilité - Mobilic");
+  usePageTitle("Déclaration d'accessibilité - Tokrize");
 
   return (
     <>
       <h1>Déclaration d'accessibilité</h1>
       <p>
-        Le Ministère de l'Aménagement du territoire et de la Décentralisation
-        s'engage à rendre son service Mobilic accessible conformément à
-        l'article 47 de la loi n° 2005-102 du 11 février 2005.
+        Tokrize s'efforce de rendre son service accessible conformément aux
+        exigences applicables aux services numériques en France.
       </p>
       <p>
         À cette fin, il met en œuvre la stratégie et les actions suivantes
@@ -28,13 +27,13 @@ function AccessibilityDeclaration() {
         <Link to="/schema-pluriannuel">schéma pluriannuel</Link>
       </p>
       <p>
-        Cette déclaration d'accessibilité s'applique au site Mobilic (
-        <Link href="https://mobilic.beta.gouv.fr">https://mobilic.beta.gouv.fr</Link>).
+        Cette déclaration d'accessibilité s'applique au site Tokrize (
+        <Link href="https://tokrize.com">https://tokrize.com</Link>).
       </p>
 
       <h2>État de conformité</h2>
       <p>
-        Mobilic est non conforme avec le référentiel général d'amélioration de
+        Tokrize est non conforme avec le référentiel général d'amélioration de
         l'accessibilité (RGAA), version 4.1.2.
       </p>
 
@@ -366,14 +365,14 @@ function AccessibilityDeclaration() {
       <h2>Retour d'information et contact</h2>
       <p>
         Si vous n'arrivez pas à accéder à un contenu ou à un service, vous
-        pouvez contacter le responsable de Mobilic pour être orienté vers une
+        pouvez contacter le responsable de Tokrize pour être orienté vers une
         alternative accessible ou obtenir le contenu sous une autre forme.
       </p>
 
       <p>
         Envoyer un message&nbsp;:{" "}
-        <Link href="mailto:contact@mobilic.beta.gouv.fr">
-          contact@mobilic.beta.gouv.fr
+        <Link href="mailto:bouazzalaref@gmail.com">
+          bouazzalaref@gmail.com
         </Link>
       </p>
 

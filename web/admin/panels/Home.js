@@ -17,7 +17,7 @@ import { SEND_INVITATIONS_REMINDERS } from "common/utils/apiQueries/employments"
 import { useSnackbarAlerts } from "../../common/Snackbar";
 import { formatCompleteDateFromString } from "common/utils/time";
 import { formatPersonName } from "common/utils/coworkers";
-import { MOBILIC_BLUE } from "common/utils/theme";
+import { TOKRIZE_BLUE } from "common/utils/theme";
 import { PRETTY_LABELS } from "./RegulatoryRespect/RegulatoryRespectAlertsRecap";
 import { useDayDrawer } from "../drawers/DayDrawer";
 import { aggregateWorkDayPeriods } from "../utils/workDays";
@@ -47,7 +47,7 @@ function KpiCard({ title, count, buttonLabel, onButtonClick }) {
         flex: 1,
         minWidth: 250,
         border: "1px solid #DDDDDD",
-        borderBottom: `4px solid ${MOBILIC_BLUE}`,
+        borderBottom: `4px solid ${TOKRIZE_BLUE}`,
         borderRadius: "4px",
         p: 3,
         display: "flex",
@@ -456,7 +456,7 @@ export default function Home({ setShouldRefreshData }) {
         <Typography
           sx={{ fontSize: "1.5rem", fontWeight: 700, color: "#161616" }}
         >
-          Bienvenue sur Mobilic !
+          Bienvenue sur Tokrize !
         </Typography>
       </Box>
 
@@ -581,7 +581,7 @@ export default function Home({ setShouldRefreshData }) {
                   }}
                 >
                   <Typography>
-                    Tous les salariés ont lancé Mobilic aujourd'hui
+                    Tous les salariés ont lancé Tokrize aujourd'hui
                   </Typography>
                 </Box>
               ) : (
@@ -589,8 +589,8 @@ export default function Home({ setShouldRefreshData }) {
                   count={summary.inactiveEmployeesCount}
                   label={
                     summary.inactiveEmployeesCount === 1
-                      ? "salarié n'a pas lancé Mobilic"
-                      : "salariés n'ont pas lancé Mobilic"
+                      ? "salarié n'a pas lancé Tokrize"
+                      : "salariés n'ont pas lancé Tokrize"
                   }
                   onClick={() =>
                     history.push({

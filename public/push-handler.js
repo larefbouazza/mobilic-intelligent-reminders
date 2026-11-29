@@ -15,10 +15,10 @@ self.addEventListener("push", function (event) {
       : "";
   var options = {
     body: (payload.body || "") + safetyNotice,
-    icon: "/logos/logo192.png",
-    badge: "/logos/logo48-maskable.png",
+    icon: "/tokrize-mark.svg",
+    badge: "/tokrize-mark.svg",
     data: payload.data || {},
-    tag: payload.tag || "mobilic-notification",
+    tag: payload.tag || "tokrize-notification",
     renotify: true,
     silent: false,
     requireInteraction: true,
@@ -34,7 +34,7 @@ self.addEventListener("push", function (event) {
   if (Array.isArray(pushActions)) {
     options.actions = pushActions;
     // Keep the action map in notification.data so notificationclick can
-    // resolve the pressed icon to its safe Mobilic deep link.
+    // resolve the pressed icon to its safe Tokrize deep link.
     options.data.actions = pushActions;
   }
   if (payload.data && payload.data.url) options.data.url = payload.data.url;

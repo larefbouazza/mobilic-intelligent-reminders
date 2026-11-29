@@ -11,7 +11,7 @@ export default function SchemaPluriannuel() {
 }
 
 function SchemaPluriannuelContent() {
-  usePageTitle("Schéma pluriannuel d'accessibilité - Mobilic");
+  usePageTitle("Schéma pluriannuel d'accessibilité - Tokrize");
 
   return (
     <>
@@ -20,16 +20,16 @@ function SchemaPluriannuelContent() {
       <h2>Introduction</h2>
       <p>
         Ce document présente la politique d'accessibilité de la start-up
-        d'État <b>Mobilic</b> pour les années <b>2026 à 2029</b>. L'objectif
+        d'État <b>Tokrize</b> pour les années <b>2026 à 2029</b>. L'objectif
         principal est d'ancrer l'accessibilité au cœur des pratiques de
         l'équipe produit pour garantir l'accès de nos services à tous,
         conformément à l'article 47 de la loi n° 2005-102.
       </p>
       <p>
-        Mobilic permet de lutter contre le travail dissimulé dans le secteur
+        Tokrize permet de lutter contre le travail dissimulé dans le secteur
         du transport routier léger en offrant un outil numérique de suivi du
         temps de travail réglementaire (prévu par l'arrêté du 6 mars 2025) aux
-        personnels roulants. Mobilic certifie les temps de travail et assure
+        personnels roulants. Tokrize certifie les temps de travail et assure
         la traçabilité des actions effectuées par les personnels roulants et
         les gestionnaires des entreprises du secteur. Lors d'un contrôle, les
         agents récupèrent les données et peuvent constater les infractions au
@@ -38,7 +38,7 @@ function SchemaPluriannuelContent() {
 
       <h2>Périmètre</h2>
       <p>
-        L'accessibilité de Mobilic est mesurée et travaillée sur trois
+        L'accessibilité de Tokrize est mesurée et travaillée sur trois
         interfaces distinctes :
       </p>
       <ul>
@@ -60,7 +60,7 @@ function SchemaPluriannuelContent() {
 
       <h2>Ressources humaines et techniques</h2>
       <p>
-        Pour construire un service accessible, Mobilic dispose des ressources
+        Pour construire un service accessible, Tokrize dispose des ressources
         suivantes :
       </p>
 
@@ -93,7 +93,7 @@ function SchemaPluriannuelContent() {
       </ul>
 
       <h3>Aides externes</h3>
-      <p>Mobilic a fait appel et peut s'aider des ressources suivantes :</p>
+      <p>Tokrize a fait appel et peut s'aider des ressources suivantes :</p>
       <ul>
         <li>
           Des <b>prestataires externes</b>, via l'activation des marchés
@@ -110,16 +110,15 @@ function SchemaPluriannuelContent() {
           cours)
         </li>
         <li>
-          L'écosystème <b>beta.gouv</b>, notamment les canaux d'entraide pour
-          l'échange de bonnes pratiques, le partage de retours d'expérience
-          et la résolution des blocages techniques ayant été rencontrées par
-          d'autres startups d'État.
+          Les ressources publiques et les communautés d'accessibilité
+          numérique, notamment les canaux d'entraide pour l'échange de bonnes
+          pratiques et le partage de retours d'expérience.
         </li>
       </ul>
 
       <h3>Moyens techniques</h3>
       <p>
-        Mobilic propose les moyens techniques suivants pour gérer et tester
+        Tokrize propose les moyens techniques suivants pour gérer et tester
         l'accessibilité numérique :
       </p>
       <ul>
@@ -143,7 +142,7 @@ function SchemaPluriannuelContent() {
         du produit ainsi qu'à l'obligation réglementaire de les appliquer. Au
         quotidien, chacun intègre ces exigences dans son travail et l'équipe
         s'appuie sur la documentation officielle pour prévenir ou résoudre
-        les problèmes d'accessibilité dans Mobilic.
+        les problèmes d'accessibilité dans Tokrize.
       </p>
 
       <h3>Intégration de l'accessibilité dans le cycle produit</h3>
@@ -198,7 +197,7 @@ function SchemaPluriannuelContent() {
 
       <h2>Traitement des retours usagers</h2>
       <p>
-        Conformément aux exigences du RGAA, Mobilic permet à tout utilisateur
+        Conformément aux exigences du RGAA, Tokrize permet à tout utilisateur
         de signaler un défaut d'accessibilité afin d'obtenir une alternative
         ou un correctif :
       </p>
@@ -206,7 +205,7 @@ function SchemaPluriannuelContent() {
         <li>
           Un lien « Accessibilité » est intégré de manière visible dans le
           pied de page de l'application afin de diriger directement
-          l'utilisateur vers l'adresse de contact de Mobilic.
+          l'utilisateur vers l'adresse de contact de Tokrize.
         </li>
         <li>
           L'équipe réceptionne et traite l'ensemble des signalements liés à
@@ -296,10 +295,10 @@ function SchemaPluriannuelContent() {
       <p>
         Suite à cette phase de remédiation, un audit de conformité sera
         planifié auprès d'un prestataire externe spécialisé afin d'évaluer
-        le taux de conformité de Mobilic.
+        le taux de conformité de Tokrize.
       </p>
       <p>
-        Une première déclaration d'accessibilité officielle de Mobilic sera
+        Une première déclaration d'accessibilité officielle de Tokrize sera
         publiée dès la livraison du rapport d'audit pour atteindre notre
         objectif de 95 % de conformité.
       </p>

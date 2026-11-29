@@ -7,8 +7,8 @@ import { ExternalLink } from "../common/ExternalLink";
 import Typography from "@mui/material/Typography";
 import { Checkbox } from "@codegouvfr/react-dsfr/Checkbox";
 
-export const CGU_EXTERNAL_URL = "https://cgu.mobilic.beta.gouv.fr";
-export const CGU_API_EXTERNAL_URL = "https://cgu-api.mobilic.beta.gouv.fr/";
+export const CGU_EXTERNAL_URL = "https://tokrize.com/legal-notices";
+export const CGU_API_EXTERNAL_URL = "https://tokrize.com/legal-notices";
 
 function CGUModal({ open, handleClose, handleAccept, handleReject }) {
   const store = useStoreSyncedWithLocalStorage();

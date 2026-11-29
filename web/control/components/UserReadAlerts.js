@@ -95,7 +95,7 @@ const HELPER_TEXT_LIC_PAPIER = (
 );
 export const WarningComputedAlerts = () => (
   <Notice
-    description="Les infractions calculées par Mobilic se basent sur la version
+    description="Les infractions calculées par Tokrize se basent sur la version
               validée par le gestionnaire, ou, si elle n’a pas été faite au
               moment du contrôle, sur celle du salarié."
   />
@@ -277,7 +277,7 @@ export function UserReadAlerts({
                     {!isReportingInfractions ? (
                       <TitleContainer>
                         <FieldTitle component="h2" className={classes.infringementLabel}>
-                          Infractions calculées par Mobilic
+                          Infractions calculées par Tokrize
                         </FieldTitle>
                         <Button
                           priority="primary"
@@ -296,7 +296,7 @@ export function UserReadAlerts({
                         {
                           controlType !== CONTROL_TYPES.LIC_PAPIER.label &&
                           <FieldTitle component="h2" className={classes.smallInfringementLabel} >
-                            Infractions calculées par Mobilic
+                            Infractions calculées par Tokrize
                           </FieldTitle>
                         }
                       </div>
@@ -412,13 +412,13 @@ export function UserReadAlerts({
                       type="warning"
                       description={
                         <>
-                          Les données collectées par Mobilic sont déclaratives
+                          Les données collectées par Tokrize sont déclaratives
                           et sont donc susceptibles d'erreurs ou d'oublis. En
                           cas de données manquantes ou inexactes les alertes
                           réglementaires ne peuvent pas être remontées
                           correctement.
                           <br />
-                          Mobilic sert à faciliter le travail d'enquête des
+                          Tokrize sert à faciliter le travail d'enquête des
                           inspecteurs sans se substituer à lui.
                         </>
                       }

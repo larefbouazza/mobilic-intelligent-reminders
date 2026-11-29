@@ -1,17 +1,14 @@
-# Tokrize Temps Pro
+# Tokrize branding
 
-The commercial brand of this fork is **Tokrize Temps Pro**.
-
-The first market vertical is **Tokrize Livraison** for delivery and other
-mobile teams. Mobilic remains the official regulatory interoperability layer;
-this product must not present itself as a government service or as the official
-Mobilic website.
-
-## Public positioning
-
-> Le temps de travail, simplement et en conformité.
-
-Use the Tokrize identity in the application shell, install metadata, public
-pages, and notifications. Keep the original MIT license and attribution, and
-keep official Mobilic/API references where they describe the interoperability
-workflow or regulatory source.
+- Primary brand: **Tokrize Temps Pro**.
+- Initial product vertical: **Tokrize Livraison**.
+- Positioning: independent software for work-time, break and mobile-team
+  management.
+- Tokrize must not use government logos, government domains, public-service
+  wording or third-party trademarks in its user interface.
+- The product must not claim government approval, official status or legal
+  certification unless a written authorization exists for that exact release.
+- Required upstream and third-party license notices remain in `LICENSE.txt`
+  and the dependency metadata; they are legal notices, not product branding.
+- All privacy, terms, data-retention, hosting and contact details must match
+  the actual production infrastructure before a store submission.

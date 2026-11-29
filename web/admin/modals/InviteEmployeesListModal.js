@@ -213,7 +213,7 @@ export default function InviteEmployeesListModal({
       <>
         <p>
           Invitez plusieurs salariés en une fois, en renseignant leur adresse
-          e-mail ou identifiant Mobilic, ou en copiant une liste dans l'encadré
+          e-mail ou identifiant Tokrize, ou en copiant une liste dans l'encadré
           ci-dessous.
         </p>
         <ListInput list={list} removeEntry={handleRemoveEntry} />

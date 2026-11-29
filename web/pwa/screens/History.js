@@ -64,7 +64,7 @@ import { LogHolidayButton } from "../../common/LogHolidayButton";
 import { cx } from "@codegouvfr/react-dsfr/tools/cx";
 import { fr } from "@codegouvfr/react-dsfr";
 import { getDayChip } from "../components/history/Chips";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Stack } from "@mui/material";
 import { USER_MISSIONS_HISTORY_QUERY } from "common/utils/apiQueries/user";
 
@@ -196,7 +196,7 @@ export function History({
   const alerts = useSnackbarAlerts();
   const classes = useStyles();
   const { openHolidaysModal, closeHolidaysModal } = useHolidays();
-  usePageTitle("Historique - Mobilic");
+  usePageTitle("Historique - Tokrize");
 
   const actualUserId = userId || store.userId();
   const currentCompanies = store.companies();
@@ -426,7 +426,7 @@ export function History({
     >
       {!isInControl && (
         <>
-          <MobilicHeader forceMobile />
+          <TokrizeHeader forceMobile />
           <Stack
             direction="row"
             alignItems="center"

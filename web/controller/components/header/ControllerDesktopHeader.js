@@ -38,7 +38,7 @@ export function ControllerDesktopHeader() {
         Documentation
       </LinkButton>
       <LinkButton
-        href="https://mobilic.gitbook.io/mobilic-faq-dediee-aux-corps-de-controle/"
+        href="https://tokrize.gitbook.io/tokrize-faq-dediee-aux-corps-de-controle/"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -47,7 +47,7 @@ export function ControllerDesktopHeader() {
       <LinkButton
         target="_blank"
         rel="noopener noreferrer"
-        href="https://mobilic.gitbook.io/natinf-expliques/"
+        href="https://tokrize.gitbook.io/natinf-expliques/"
       >
         NATINF expliqués
       </LinkButton>

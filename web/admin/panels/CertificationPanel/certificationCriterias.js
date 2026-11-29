@@ -2,15 +2,15 @@ import React from "react";
 
 export const CERTIFICATION_CRITERIAS = {
   beActive: {
-    title: "La majorité des salariés inscrits utilisent Mobilic",
+    title: "La majorité des salariés inscrits utilisent Tokrize",
     explanation: (
       <span>
         Entreprises de moins de 5 salariés : au moins 50 % des salariés inscrits
-        sur Mobilic s'en servent au quotidien (cela signifie que, sur une une
+        sur Tokrize s'en servent au quotidien (cela signifie que, sur une une
         période de 30 jours, ils ont au moins enregistré 2 activités par jour
         pendant 10 jours). <br />
         <br /> Entreprises d'au moins 5 salariés : au moins 60 % des salariés
-        inscrits sur Mobilic s'en servent au quotidien.
+        inscrits sur Tokrize s'en servent au quotidien.
       </span>
     )
   },
@@ -55,7 +55,7 @@ export const CERTIFICATION_CRITERIAS = {
         Les activités enregistrées ne doivent pas provoquer d'alertes
         réglementaires.
         <br />
-        Mobilic applique un seuil de tolérance de 10%.
+        Tokrize applique un seuil de tolérance de 10%.
       </span>
     )
   }

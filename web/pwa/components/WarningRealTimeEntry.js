@@ -1,7 +1,7 @@
 import React from "react";
 import { Notice } from "@codegouvfr/react-dsfr/Notice";
 
-const DISMISSED_STORAGE_KEY_PREFIX = "mobilic.warningRealTimeEntry.dismissed.";
+const DISMISSED_STORAGE_KEY_PREFIX = "tokrize.warningRealTimeEntry.dismissed.";
 
 export const WarningRealTimeEntry = ({ dismissKey }) => {
   const storageKey = `${DISMISSED_STORAGE_KEY_PREFIX}${dismissKey}`;
@@ -26,7 +26,7 @@ export const WarningRealTimeEntry = ({ dismissKey }) => {
       title="Saisissez vos activités en temps réel pour vous assurer que vos heures sont bien rémunérées."
       link={{
         linkProps: {
-          href: "https://mobilic.beta.gouv.fr/resources/regulations",
+          href: "https://tokrize.com/resources/regulations",
           style: {
             display: "flex",
             alignItems: "center",

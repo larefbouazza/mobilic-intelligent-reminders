@@ -1,7 +1,7 @@
 import React from "react";
 import { makeStyles } from "@mui/styles";
 import Typography from "@mui/material/Typography";
-import { MobilicHeader } from "../../../common/Header";
+import { TokrizeHeader } from "../../../common/Header";
 import { usePageTitle } from "../../../common/UsePageTitle";
 import Notice from "../../../common/Notice";
 import { Main } from "../../../common/semantics/Main";
@@ -28,12 +28,12 @@ const useStyles = makeStyles(theme => ({
   }
 }));
 export function ControllerQRCodeNotRecognized() {
-  usePageTitle("Erreur QRCode - Mobilic");
+  usePageTitle("Erreur QRCode - Tokrize");
   const classes = useStyles();
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         className={`${classes.container} ${classes.whiteSection}`}
         maxWidth="xl"
@@ -43,7 +43,7 @@ export function ControllerQRCodeNotRecognized() {
         <Typography>
           Nous n'avons pas pu vérifier la validité de ce QR Code. Il se peut que
           le QR Code scanné{" "}
-          <b>provienne d'une application tierce non interfacée à Mobilic.</b>
+          <b>provienne d'une application tierce non interfacée à Tokrize.</b>
         </Typography>
         <Notice
           type="warning"

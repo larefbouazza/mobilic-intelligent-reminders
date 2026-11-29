@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Footer } from "../footer";
 import { PaperContainerTitle } from "../../common/PaperContainer";
 import { Breadcrumb } from "@codegouvfr/react-dsfr/Breadcrumb";
@@ -16,7 +16,7 @@ import { Button } from "@codegouvfr/react-dsfr/Button";
 import { Main } from "../../common/semantics/Main";
 
 export function ControllerResourcePage() {
-  usePageTitle("Documentation Contrôleur - Mobilic");
+  usePageTitle("Documentation Contrôleur - Tokrize");
   const classes = resourcePagesClasses();
 
   const allNoticesLink =
@@ -26,7 +26,7 @@ export function ControllerResourcePage() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false}>
         <Container
           className={`${classes.container} ${classes.whiteSection}`}
@@ -52,7 +52,7 @@ export function ControllerResourcePage() {
             </PaperContainerTitle>
             <Typography variant={"h3"} className={classes.resourceSubtitle}>
               Je suis contrôleur des transports terrestres et j’apprends à
-              utiliser Mobilic
+              utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item sm={6}>
@@ -102,7 +102,7 @@ export function ControllerResourcePage() {
               variant={"h3"}
               className={classes.itAgentResourceSubtitle}
             >
-              Je suis inspecteur du travail et j’apprends à utiliser Mobilic
+              Je suis inspecteur du travail et j’apprends à utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item sm={6}>
@@ -151,7 +151,7 @@ export function ControllerResourcePage() {
               className={classes.itAgentResourceSubtitle}
             >
               Je fais partie des forces de sécurité intérieure et j’apprends à
-              utiliser Mobilic
+              utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item sm={6}>
@@ -203,7 +203,7 @@ export function ControllerResourcePage() {
         >
           <Container maxWidth="xl" className={classes.inner}>
             <Typography variant={"h3"} className={classes.resourceSubtitle}>
-              Je souhaite diffuser Mobilic auprès de mes collègues et des
+              Je souhaite diffuser Tokrize auprès de mes collègues et des
               entreprises que je contrôle
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>

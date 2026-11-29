@@ -4,20 +4,20 @@ import { Box, Card, Stack } from "@mui/material";
 import { resourceCardsClasses } from "./styles/ResourceCardsStyle";
 
 export const VIDEOS = {
-  Home_Mobilic: {
+  Home_Tokrize: {
     id: "873641091",
-    title: "accueil-qu-est-ce-que-mobilic",
-    description: "Mobilic, qu'est-ce que c'est ?"
+    title: "accueil-qu-est-ce-que-tokrize",
+    description: "Tokrize, qu'est-ce que c'est ?"
   },
   Home_Regulation: {
     id: "873641124",
     title: "accueil-reglementaire",
-    description: "Mobilic est-il conforme à la réglementation ?"
+    description: "Tokrize est-il conforme à la réglementation ?"
   },
   Admin_Inscription: {
     id: "873641619",
     title: "gestionnaire-inscription",
-    description: "Vous inscrire sur Mobilic"
+    description: "Vous inscrire sur Tokrize"
   },
   Admin_Utilisation: {
     id: "1092714544",
@@ -27,22 +27,22 @@ export const VIDEOS = {
   Employee_Inscription: {
     id: "873641403",
     title: "salarie-inscription",
-    description: "Inscription sur Mobilic"
+    description: "Inscription sur Tokrize"
   },
   Employee_Installation_Android: {
     id: "873641430",
     title: "salarie-installation-appli-android",
-    description: "Télécharger Mobilic sur Android"
+    description: "Télécharger Tokrize sur Android"
   },
   Employee_Installation_Iphone: {
     id: "873641464",
     title: "salarie-installation-appli-iphone",
-    description: "Télécharger Mobilic sur iPhone"
+    description: "Télécharger Tokrize sur iPhone"
   },
   Employee_Usage: {
     id: "873641485",
     title: "salarie-usage-quotidien",
-    description: "Utiliser Mobilic au quotidien"
+    description: "Utiliser Tokrize au quotidien"
   },
   Tuto_Ctt_IT: {
     id: "1198826301",

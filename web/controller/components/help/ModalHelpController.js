@@ -22,25 +22,25 @@ export function HelpController() {
         iconName={"fr-icon-scales-3-line"}
         title="NATINF expliqués"
         description="Comprendre les codes associés aux seuils réglementaires"
-        linkTo="https://mobilic.gitbook.io/natinf-expliques/"
+        linkTo="https://tokrize.gitbook.io/natinf-expliques/"
       />
       <ControllerHelpCard
         iconName={"fr-icon-question-fill"}
         title="FAQ"
         description="Trouvez les réponses à vos questions"
-        linkTo="https://mobilic.gitbook.io/mobilic-faq-dediee-aux-corps-de-controle/"
+        linkTo="https://tokrize.gitbook.io/tokrize-faq-dediee-aux-corps-de-controle/"
       />
       <ControllerHelpCard
         iconName={"fr-icon-git-repository-fill"}
         title="Documentation"
-        description="Comment utiliser Mobilic ?"
-        linkTo="https://mobilic.beta.gouv.fr/resources/controller"
+        description="Comment utiliser Tokrize ?"
+        linkTo="https://tokrize.com/resources/controller"
       />
       {process.env.REACT_APP_BREVO_CONV_ID && (
         <ControllerHelpCard
           iconName={"fr-icon-questionnaire-fill"}
           title="Service Support"
-          description="Un problème technique ou une question règlementaire ? Contactez l'équipe Mobilic"
+          description="Un problème technique ou une question règlementaire ? Contactez l'équipe Tokrize"
           clickAction={handleChatClick}
         />
       )}

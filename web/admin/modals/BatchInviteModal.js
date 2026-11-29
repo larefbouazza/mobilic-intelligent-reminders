@@ -14,8 +14,8 @@ export default function BatchInviteModal({
   isNewAdmin = false,
   title = "",
   description = "",
-  inputLabel = "Adresses e-mail ou identifiants Mobilic",
-  inputHintText = "Saisissez des adresses e-mail (prenom.nom@domaine.fr) ou des identifiants Mobilic (nombres entiers). Si vous les copiez-collez, veillez à bien les séparer par un espace, une virgule ou un point-virgule dans le fichier d'origine.",
+  inputLabel = "Adresses e-mail ou identifiants Tokrize",
+  inputHintText = "Saisissez des adresses e-mail (prenom.nom@domaine.fr) ou des identifiants Tokrize (nombres entiers). Si vous les copiez-collez, veillez à bien les séparer par un espace, une virgule ou un point-virgule dans le fichier d'origine.",
   acceptButtonTitle = "",
   onClose,
   validationFn,
@@ -45,7 +45,7 @@ export default function BatchInviteModal({
       title={
         title ||
         (isNewAdmin
-          ? "Invitez vos salariés sur Mobilic !"
+          ? "Invitez vos salariés sur Tokrize !"
           : "Inviter une liste d'emails ou d'identifiants")
       }
       content={
@@ -55,7 +55,7 @@ export default function BatchInviteModal({
               <>
                 <p>
                   Invitez plusieurs salariés en une fois en renseignant leur
-                  adresse e-mail ou identifiant Mobilic, ou en copiant une
+                  adresse e-mail ou identifiant Tokrize, ou en copiant une
                   liste dans l'encadré ci-dessous.
                 </p>
                 <p>
@@ -67,7 +67,7 @@ export default function BatchInviteModal({
             ) : (
               <p>
                 Invitez plusieurs salariés en une fois en renseignant leur
-                adresse e-mail ou identifiant Mobilic, ou en copiant une
+                adresse e-mail ou identifiant Tokrize, ou en copiant une
                 liste dans l'encadré ci-dessous.
               </p>
             ))}

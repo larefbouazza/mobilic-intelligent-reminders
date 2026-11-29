@@ -26,24 +26,24 @@ export function EnvironmentHeader() {
       className={classes.header}
       title={
         staging
-          ? "Vous êtes sur l'environnement de recette Mobilic, utilisé uniquement en interne pour tester les nouvelles fonctionnalités. Le bon fonctionnement du service n'est pas garanti."
-          : 'Vous êtes sur l\'environnement "bac à sable" Mobilic, qui sert de démo du service.'
+          ? "Vous êtes sur l'environnement de recette Tokrize, utilisé uniquement en interne pour tester les nouvelles fonctionnalités. Le bon fonctionnement du service n'est pas garanti."
+          : 'Vous êtes sur l\'environnement "bac à sable" Tokrize, qui sert de démo du service.'
       }
       description={
         <Stack direction={{ xs: "column", sm: "row" }}>
           <Link
             variant="body1"
-            href="https://mobilic.beta.gouv.fr"
+            href="https://tokrize.com"
             target="_blank"
             rel="noopener"
             style={{ marginRight: 16 }}
           >
-            Lien vers Mobilic
+            Lien vers Tokrize
           </Link>
           {staging && (
             <Link
               variant="body1"
-              href="https://sandbox.mobilic.beta.gouv.fr"
+              href="https://tokrize.com"
               target="_blank"
               rel="noopener"
             >

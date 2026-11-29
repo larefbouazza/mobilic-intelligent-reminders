@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import { makeStyles } from "@mui/styles";
 import Typography from "@mui/material/Typography";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Footer } from "./footer";
 import { Table } from "@codegouvfr/react-dsfr/Table";
 import { Button } from "@codegouvfr/react-dsfr/Button";
@@ -51,7 +51,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export function Certificate() {
-  usePageTitle("Certificat - Mobilic");
+  usePageTitle("Certificat - Tokrize");
   const classes = useStyles();
   const alerts = useSnackbarAlerts();
   const api = useApi();
@@ -89,7 +89,7 @@ export function Certificate() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main 
         className={`${classes.container}`}
         sx={{ marginBottom: 15 }}
@@ -102,20 +102,20 @@ export function Certificate() {
           </Box>
           <Stack direction="column" textAlign="left" rowGap={4}>
             <Typography>
-              Le certificat, fourni par l'équipe Mobilic, atteste du fait qu'une
+              Le certificat, fourni par l'équipe Tokrize, atteste du fait qu'une
               entreprise se plie à la réglementation de suivi du temps de
-              travail et, pour cela, utilise Mobilic de manière conforme.
+              travail et, pour cela, utilise Tokrize de manière conforme.
               L'attestation est valable pour une durée de 6 mois.
             </Typography>
             <Notice
               type="warning"
-              description="Attention, le certificat Mobilic n'est en aucun cas gage de respect
+              description="Attention, le certificat Tokrize n'est en aucun cas gage de respect
         total de la réglementation par l'entreprise. Il n'atteste que de la
         bonne utilisation de l'outil de suivi du temps de travail."
             />
             <ExternalLink
-              url="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/comment-obtenir-le-certificat-mobilic/"
-              text="Qu'est-ce que le certificat Mobilic ?"
+              url="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/comment-obtenir-le-certificat-tokrize/"
+              text="Qu'est-ce que le certificat Tokrize ?"
             />
             <Typography variant="h4" margin="auto">
               Consultez le statut de certification d'une entreprise :
@@ -159,7 +159,7 @@ export function Certificate() {
                   entreprise.
                 </Typography>
                 <Typography textAlign="center">
-                  Il est possible qu'elle ne soit pas inscrite sur Mobilic ou
+                  Il est possible qu'elle ne soit pas inscrite sur Tokrize ou
                   qu'elle ne soit pas certifiée.
                 </Typography>
               </>

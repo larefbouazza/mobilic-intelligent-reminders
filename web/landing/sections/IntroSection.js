@@ -34,7 +34,7 @@ const PhoneImageComponent = () => {
       <img
         className={classes.phoneImage}
         src={BackgroundHorizontalImage}
-        alt="Mobilic-hero"
+        alt="Tokrize-hero"
         width="100%"
         height="auto"
       />
@@ -47,7 +47,7 @@ const Explanation = () => {
   return (
     <Stack direction="column" rowGap={2}>
       <Typography className={classes.explanation}>
-        Mobilic est une alternative numérique au livret individuel de contrôle
+        Tokrize est une alternative numérique au livret individuel de contrôle
         (LIC).
       </Typography>
       <Typography

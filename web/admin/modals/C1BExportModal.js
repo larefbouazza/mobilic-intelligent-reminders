@@ -117,14 +117,14 @@ export default function C1BExportModal({
       content={
         <>
           <Typography gutterBottom>
-            Mobilic permet d'exporter les données d'activité au format C1B, qui
+            Tokrize permet d'exporter les données d'activité au format C1B, qui
             est le format utilisé pour les données des{" "}
             <strong>cartes conducteur</strong> de{" "}
             <strong>chronotachygraphe</strong>.
           </Typography>
           <Typography gutterBottom>
             Si vous êtes équipés d'un logiciel d'analyse des données tachyraphe
-            vous pouvez donc l'utiliser pour traiter les données Mobilic, une
+            vous pouvez donc l'utiliser pour traiter les données Tokrize, une
             fois exportées dans ce format.
           </Typography>
           <Typography component="h2" variant="h6" className={classes.subtitle}>
@@ -147,16 +147,16 @@ export default function C1BExportModal({
             description={
               <ul>
                 <li>
-                  Les fichiers générés par Mobilic respectent la norme C1B, mais
+                  Les fichiers générés par Tokrize respectent la norme C1B, mais
                   ne sont pour autant pas tout à fait identiques aux fichiers
                   des cartes conducteur (ex. : certaines parties sont laissées
                   vides faute de données, les signatures numériques sont
                   différentes ...). <br />
-                  Si jamais vous ne parvenez à lire les fichiers Mobilic depuis
+                  Si jamais vous ne parvenez à lire les fichiers Tokrize depuis
                   votre logiciel d'analyse n'hésitez pas à nous contacter à
                   l'adresse mail{" "}
-                  <a href="mailto:contact@mobilic.beta.gouv.fr">
-                    contact@mobilic.beta.gouv.fr
+                  <a href="mailto:bouazzalaref@gmail.com">
+                    bouazzalaref@gmail.com
                   </a>
                   .
                 </li>

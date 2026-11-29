@@ -172,7 +172,7 @@ export function MissionEmployeeCard({
               <>La validation par le salarié n'a pas eu lieu pour </>
             }
             linkText="l'une des raisons suivantes."
-            linkUrl="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic/suivi-et-validation-du-temps-de-travail#en-tant-que-gestionnaire-je-peux-uniquement-modifier-et-valider-les-missions-validees-par-les-salari"
+            linkUrl="https://tokrize.com/usages-et-fonctionnement-de-tokrize/suivi-et-validation-du-temps-de-travail#en-tant-que-gestionnaire-je-peux-uniquement-modifier-et-valider-les-missions-validees-par-les-salari"
           />
         ) : (
           <MissionValidations
@@ -385,7 +385,7 @@ export function MissionEmployeeCard({
                     <>La validation par le salarié n'a pas eu lieu pour </>
                   }
                   linkText="l'une des raisons suivantes."
-                  linkUrl="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic/suivi-et-validation-du-temps-de-travail#en-tant-que-gestionnaire-je-peux-uniquement-modifier-et-valider-les-missions-validees-par-les-salari"
+                  linkUrl="https://tokrize.com/usages-et-fonctionnement-de-tokrize/suivi-et-validation-du-temps-de-travail#en-tant-que-gestionnaire-je-peux-uniquement-modifier-et-valider-les-missions-validees-par-les-salari"
                 />
               )}
               <AdminMissionValidations

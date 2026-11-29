@@ -55,7 +55,7 @@ export default function PushNotificationBanner() {
       <Box className={classes.content}>
         <Typography className={classes.text}>
           {bannerText ||
-            "Pour recevoir des informations de la part de Mobilic, cliquez sur le bouton suivant :"}
+            "Pour recevoir des informations de la part de Tokrize, cliquez sur le bouton suivant :"}
         </Typography>
         <Button
           iconId="fr-icon-notification-3-line"

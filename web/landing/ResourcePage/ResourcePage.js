@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Footer } from "../footer";
 import { PaperContainerTitle } from "../../common/PaperContainer";
 import { FaqCard } from "./FaqCard";
@@ -62,12 +62,12 @@ export const RESOURCES_DOCUMENT = {
 };
 
 export function ResourcePage() {
-  usePageTitle("Documentation - Mobilic");
+  usePageTitle("Documentation - Tokrize");
   const classes = resourcePagesClasses();
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false} sx={{ marginBottom: 4 }}>
         <Container
           className={`${classes.container} ${classes.whiteSection}`}
@@ -82,31 +82,31 @@ export function ResourcePage() {
               component="h2"
               className={classes.resourceSubtitle}
             >
-              Je découvre Mobilic
+              Je découvre Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item xs={12} sm={4}>
                 <FaqCard
                   titleProps={{ component: "h3" }}
-                  question="Qu'est ce que Mobilic ?"
-                  answer="Mobilic est un outil numérique de saisie et de suivi du temps de travail."
-                  link="https://faq.mobilic.beta.gouv.fr/comprendre-ce-quest-mobilic/vos-questions-recurrentes"
+                  question="Qu'est ce que Tokrize ?"
+                  answer="Tokrize est un outil numérique de saisie et de suivi du temps de travail."
+                  link="https://tokrize.com/comprendre-ce-quest-tokrize/vos-questions-recurrentes"
                 />
               </Grid>
               <Grid item xs={12} sm={4}>
                 <FaqCard
                   titleProps={{ component: "h3" }}
-                  question="Qui est concerné par Mobilic ?"
+                  question="Qui est concerné par Tokrize ?"
                   answer="Toutes les entreprises de transport léger et de déménagement."
-                  link="https://faq.mobilic.beta.gouv.fr/comprendre-ce-quest-mobilic/vos-questions-recurrentes"
+                  link="https://tokrize.com/comprendre-ce-quest-tokrize/vos-questions-recurrentes"
                 />
               </Grid>
               <Grid item xs={12} sm={4}>
                 <FaqCard
                   titleProps={{ component: "h3" }}
-                  question="Est-il possible de remplacer le livret individuel de contrôle par Mobilic ?"
-                  answer="Oui, si vous utilisez Mobilic, vous n'avez pas besoin de continuer à remplir le LIC."
-                  link="https://faq.mobilic.beta.gouv.fr/comprendre-ce-quest-mobilic/securite-et-confidentialite-des-donnees"
+                  question="Est-il possible de remplacer le livret individuel de contrôle par Tokrize ?"
+                  answer="Oui, si vous utilisez Tokrize, vous n'avez pas besoin de continuer à remplir le LIC."
+                  link="https://tokrize.com/comprendre-ce-quest-tokrize/securite-et-confidentialite-des-donnees"
                 />
               </Grid>
             </Grid>
@@ -115,7 +115,7 @@ export function ResourcePage() {
               size="small"
               className={classes.viewAllButton}
               linkProps={{
-                href: "https://faq.mobilic.beta.gouv.fr/",
+                href: "https://tokrize.com/",
                 target: "_blank"
               }}
             >
@@ -133,7 +133,7 @@ export function ResourcePage() {
               component="h2"
               className={classes.resourceSubtitle}
             >
-              Je cherche de la documentation pour m'aider à utiliser Mobilic
+              Je cherche de la documentation pour m'aider à utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item xs={12} sm={3}>
@@ -162,7 +162,7 @@ export function ResourcePage() {
               </Grid>
               <Grid item xs={12} sm={3}>
                 <IconCard
-                  href="https://developers.mobilic.beta.gouv.fr"
+                  href="https://tokrize.com"
                   description="Documentation API"
                   IconComponent={SoftwareImage}
                   titleProps={{ component: "h3" }}

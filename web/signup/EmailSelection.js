@@ -170,7 +170,7 @@ export function EmailSelection() {
               )}
             </Typography>
             <Typography align="justify" className={classes.text}>
-              Par défaut Mobilic se servira de cette adresse comme point de
+              Par défaut Tokrize se servira de cette adresse comme point de
               contact uniquement pour vous communiquer des informations
               indispensables au bon fonctionnement du service.
             </Typography>
@@ -190,7 +190,7 @@ export function EmailSelection() {
                 onChange={() =>
                   setSubscribeToNewsletter(!subscribeToNewsletter)
                 }
-                label="En cochant cette case, j'accepte que mon adresse e-mail soit utilisée pour m'envoyer la lettre d'information Mobilic et pour me contacter en cas de besoin d'assistance technique."
+                label="En cochant cette case, j'accepte que mon adresse e-mail soit utilisée pour m'envoyer la lettre d'information Tokrize et pour me contacter en cas de besoin d'assistance technique."
               />
             )}
             {isAdmin && (

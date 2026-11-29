@@ -9,7 +9,7 @@ import { sanctionComparator } from "../utils/sanctionComparator";
 export function AlertsInHistory({ alertsInPeriod }) {
   return (
     <MissionReviewSection
-      title="Infractions calculées par Mobilic"
+      title="Infractions calculées par Tokrize"
       titleProps={{ component: "h2", marginBottom: 1 }}
       className="no-margin-no-padding"
     >

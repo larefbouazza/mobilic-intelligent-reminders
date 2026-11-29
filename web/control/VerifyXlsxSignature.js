@@ -1,6 +1,6 @@
 import React from "react";
 import { useDropzone } from "react-dropzone";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
@@ -20,7 +20,7 @@ import { HTTP_QUERIES } from "common/utils/apiQueries/httpQueries";
 const STATUS_MAP = {
   SUCCESS: {
     title: "fichier intègre",
-    desc: "Le fichier n'a pas été modifié après sa génération par Mobilic"
+    desc: "Le fichier n'a pas été modifié après sa génération par Tokrize"
   },
   INTERNAL_ERROR: {
     title: "erreur interne",
@@ -28,7 +28,7 @@ const STATUS_MAP = {
   },
   NETWORK_ERROR: {
     title: "erreur de connexion",
-    desc: "Le serveur Mobilic semble injoignable. Veuillez réessayer plus tard."
+    desc: "Le serveur Tokrize semble injoignable. Veuillez réessayer plus tard."
   },
   MISSING_FILE: {
     title: "pas de fichier",
@@ -36,7 +36,7 @@ const STATUS_MAP = {
   },
   MISSING_SIGNATURE: {
     title: "vérification impossible",
-    desc: "Le fichier ne provient pas de Mobilic."
+    desc: "Le fichier ne provient pas de Tokrize."
   },
   INVALID_FORMAT: {
     title: "mauvais format",
@@ -44,7 +44,7 @@ const STATUS_MAP = {
   },
   SIGNATURE_DOES_NOT_MATCH: {
     title: "fichier non intègre",
-    desc: "Le fichier a été modifié après sa génération par Mobilic."
+    desc: "Le fichier a été modifié après sa génération par Tokrize."
   },
   UNAVAILABLE: {
     title: "service non disponible",
@@ -126,7 +126,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export function XlsxVerifier() {
-  usePageTitle("Vérification Intégrité - Mobilic");
+  usePageTitle("Vérification Intégrité - Tokrize");
   const api = useApi();
   const alerts = useSnackbarAlerts();
 
@@ -191,7 +191,7 @@ export function XlsxVerifier() {
 
   return (
     <>
-      <MobilicHeader disableMenu />
+      <TokrizeHeader disableMenu />
       <PaperContainer>
         <Container className={`centered ${classes.root}`} maxWidth="sm">
           <PaperContainerTitle>
@@ -199,7 +199,7 @@ export function XlsxVerifier() {
           </PaperContainerTitle>
           <Typography align="justify" className={classes.text}>
             Vous pouvez vérifier ici l'intégrité des rapports d'activité au
-            format Excel (.xlsx) <strong>téléchargés depuis Mobilic</strong> et
+            format Excel (.xlsx) <strong>téléchargés depuis Tokrize</strong> et
             envoyés par les entreprises. Un fichier est considéré comme intègre
             s’il n'a subi{" "}
             <strong>aucune modification après son téléchargement</strong>. Cela

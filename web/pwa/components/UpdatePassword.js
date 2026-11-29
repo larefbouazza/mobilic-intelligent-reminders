@@ -58,7 +58,7 @@ export default function UpdatePasswordModal() {
         <>
           <p>
             Suite à une mise à jour de notre politique de sécurité, veuillez
-            réinitialiser votre mot de passe pour continuer à utiliser Mobilic.
+            réinitialiser votre mot de passe pour continuer à utiliser Tokrize.
           </p>
           <form
             className="vertical-form centered"

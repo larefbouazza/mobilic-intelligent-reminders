@@ -24,11 +24,11 @@ const InnerControllerControlDrawer = ({ onClose }) => {
   const handleClose = React.useCallback(() => {
     const bulletinExists = !!controlData?.controlBulletinCreationTime;
     const deliveryNotSet = controlData?.deliveredByHand === null;
-    const isControlTypeMobilic = controlType === CONTROL_TYPES.MOBILIC.label;
+    const isControlTypeTokrize = controlType === CONTROL_TYPES.MOBILIC.label;
 
     if (!bulletinExists) {
       setIsCreateBulletinModalOpen(true);
-    } else if (deliveryNotSet && !isControlTypeMobilic) {
+    } else if (deliveryNotSet && !isControlTypeTokrize) {
       actions.openHandDeliveryModal();
     } else {
       onClose();

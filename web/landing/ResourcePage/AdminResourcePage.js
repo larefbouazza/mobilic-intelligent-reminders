@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Footer } from "../footer";
 import { PaperContainerTitle } from "../../common/PaperContainer";
 import { VIDEOS, VideoCard } from "./VideoCard";
@@ -17,12 +17,12 @@ import { Button } from "@codegouvfr/react-dsfr/Button";
 import { Main } from "../../common/semantics/Main";
 
 export function AdminResourcePage() {
-  usePageTitle("Documentation Gestionnaire - Mobilic");
+  usePageTitle("Documentation Gestionnaire - Tokrize");
   const classes = resourcePagesClasses();
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false}>
         <Container
           className={`${classes.container} ${classes.whiteSection}`}
@@ -47,7 +47,7 @@ export function AdminResourcePage() {
               Je suis gestionnaire
             </PaperContainerTitle>
             <Typography variant={"h3"} className={classes.resourceSubtitle}>
-              Je souhaite apprendre à utiliser Mobilic
+              Je souhaite apprendre à utiliser Tokrize
             </Typography>
             <Grid container direction="row" alignItems="stretch" spacing={10}>
               <Grid item xs={12} sm={6}>

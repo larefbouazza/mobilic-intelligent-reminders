@@ -76,13 +76,13 @@ export default function Compatibility() {
 }
 
 function CompatibilityContent() {
-  usePageTitle("Configuration requise - Mobilic");
+  usePageTitle("Configuration requise - Tokrize");
 
   return (
     <Box className={fr.cx("fr-container", "fr-py-6w")}>
       <h1 className={fr.cx("fr-h1")}>Configuration requise</h1>
       <p className={fr.cx("fr-text--lead", "fr-mb-5w")}>
-        Mobilic fonctionne sur la plupart des appareils récents. Voici les
+        Tokrize fonctionne sur la plupart des appareils récents. Voici les
         configurations minimales recommandées pour une expérience optimale.
       </p>
 
@@ -105,7 +105,7 @@ function CompatibilityContent() {
                   iPhone 11 ou supérieur recommandé pour une expérience optimale
                 </li>
                 <li>
-                  Pour installer Mobilic sur iOS, ouvrez le site dans Safari et
+                  Pour installer Tokrize sur iOS, ouvrez le site dans Safari et
                   sélectionnez « Ajouter à l'écran d'accueil »
                 </li>
               </ul>
@@ -122,7 +122,7 @@ function CompatibilityContent() {
                 <li>
                   Téléchargez l'application depuis le{" "}
                   <a
-                    href="https://play.google.com/store/apps/details?id=fr.gouv.mobilic"
+                    href="https://play.google.com/store/apps/details?id=fr.gouv.tokrize"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Google Play Store (nouvelle fenêtre)"
@@ -150,7 +150,7 @@ function CompatibilityContent() {
           <div className={fr.cx("fr-col-12", "fr-col-md-6")}>
             <PlatformCard title="Navigateurs web">
               <p className={fr.cx("fr-text--sm", "fr-mb-2w")}>
-                Mobilic fonctionne depuis tout appareil connecté, dans un
+                Tokrize fonctionne depuis tout appareil connecté, dans un
                 navigateur moderne.
               </p>
               <Table headers={browserHeaders} data={browserData} />

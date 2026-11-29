@@ -35,18 +35,18 @@ export default function ControllerExportC1BOne({
             description={
               <>
                 <>
-                  Les fichiers générés par Mobilic respectent la norme C1B, mais
+                  Les fichiers générés par Tokrize respectent la norme C1B, mais
                   ne sont pour autant pas tout à fait identiques aux fichiers
                   des cartes conducteur (par exemple: certaines parties sont
                   laissées vides faute de données, les signatures numériques
                   sont différentes ...).
                 </>
                 <Typography mt={1}>
-                  Si jamais vous ne parvenez pas à lire les fichiers Mobilic
+                  Si jamais vous ne parvenez pas à lire les fichiers Tokrize
                   depuis votre logiciel d'analyse n'hésitez pas à nous contacter
                   à l'adresse mail{" "}
-                  <Link href="mailto:contact@mobilic.beta.gouv.fr">
-                    contact@mobilic.beta.gouv.fr
+                  <Link href="mailto:bouazzalaref@gmail.com">
+                    bouazzalaref@gmail.com
                   </Link>
                   .
                 </Typography>

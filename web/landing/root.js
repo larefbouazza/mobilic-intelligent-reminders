@@ -1,5 +1,5 @@
 import React from "react";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Footer } from "./footer";
 import { WebinarListSection } from "./sections/WebinarListSection";
 import { IntroSection } from "./sections/IntroSection";
@@ -11,10 +11,10 @@ import { AdminSection } from "./sections/AdminSection";
 import { SoftwareSection } from "./sections/SoftwareSection";
 
 export const Landing = () => {
-  usePageTitle("Accueil - Mobilic");
+  usePageTitle("Accueil - Tokrize");
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false}>
         <IntroSection />
         <VideoSection />

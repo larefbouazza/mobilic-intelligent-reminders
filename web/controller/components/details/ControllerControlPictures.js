@@ -56,7 +56,7 @@ const Content = ({ controlData, showPictures }) => {
 
   if (diffInDays < 0) {
     return (
-      <Notice description="Les photos ont été supprimées car elles ne sont conservées que 90 jours dans Mobilic." />
+      <Notice description="Les photos ont été supprimées car elles ne sont conservées que 90 jours dans Tokrize." />
     );
   }
 

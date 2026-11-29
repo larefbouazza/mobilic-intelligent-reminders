@@ -41,7 +41,7 @@ export function AgentConnectCallback() {
         alerts.error(
           formatApiError(err, (gqlError) => {
             if (graphQLErrorMatchesCode(gqlError, "AUTHENTICATION_ERROR")) {
-              return "Erreur lors de la connexion à Mobilic, veuillez réessayer plus tard.";
+              return "Erreur lors de la connexion à Tokrize, veuillez réessayer plus tard.";
             }
           }),
           "",

@@ -34,7 +34,7 @@ export function SlideshareCard({
         src={slideshareUrl}
         width="100%"
         height={customHeight || "356"}
-        title="Documentation Mobilic"
+        title="Documentation Tokrize"
         frameBorder="0"
         marginWidth="0"
         marginHeight="0"

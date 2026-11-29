@@ -4,7 +4,7 @@ import { makeStyles } from "@mui/styles";
 import Typography from "@mui/material/Typography";
 import Box from "@mui/material/Box";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Footer } from "./footer";
 import { PaperContainerTitle } from "../common/PaperContainer";
 import { shuffle } from "lodash/collection";
@@ -122,7 +122,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export function Partners() {
-  usePageTitle("Partenaires et logiciels - Mobilic");
+  usePageTitle("Partenaires et logiciels - Tokrize");
   const classes = useStyles();
   const [partnersToShow, setPartnersToShow] = React.useState([]);
   const [showAllPartners, setShowAllPartners] = React.useState(false);
@@ -141,7 +141,7 @@ export function Partners() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         className={`${classes.container} ${classes.whiteSection}`}
         maxWidth={false}
@@ -159,7 +159,7 @@ export function Partners() {
               </Typography>
               <Typography className={classes.paragraphDescription}>
                 Les entreprises partenaires soutiennent activement l’utilisation
-                de Mobilic pour le suivi du temps de travail.
+                de Tokrize pour le suivi du temps de travail.
               </Typography>
               <Grid
                 container
@@ -193,7 +193,7 @@ export function Partners() {
               <div>
                 <LinkButton
                   className={classes.cta}
-                  to="mailto:contact@mobilic.beta.gouv.fr"
+                  to="mailto:bouazzalaref@gmail.com"
                   priority="primary"
                 >
                   Devenir partenaire
@@ -225,14 +225,14 @@ export function Partners() {
                   <ul>
                     <li>
                       Les logiciels de suivi du temps de travail envoient
-                      automatiquement à Mobilic les données enregistrées par les
+                      automatiquement à Tokrize les données enregistrées par les
                       salariés, ce qui leur permet d'être conformes à la
                       réglementation en cas de contrôle ;
                     </li>
                     <br />
                     <li>
                       Les autres logiciels récupèrent automatiquement les
-                      données enregistrées dans Mobilic pour établir des
+                      données enregistrées dans Tokrize pour établir des
                       bulletins de paie ou aider à la gestion des effectifs de
                       leurs clients
                     </li>
@@ -263,10 +263,10 @@ export function Partners() {
                 </Grid>
                 <LinkButton
                   className={classes.cta}
-                  to="mailto:interfacage@mobilic.beta.gouv.fr"
+                  to="mailto:bouazzalaref@gmail.com"
                   priority="primary"
                 >
-                  S'interfacer avec Mobilic
+                  S'interfacer avec Tokrize
                 </LinkButton>
               </Box>
               <Box>

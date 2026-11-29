@@ -6,7 +6,7 @@ import Grid from "@mui/material/Grid";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { CONTROLLER_ROUTE_PREFIX } from "../../../common/routes";
-import { MobilicHeader } from "../../../common/Header";
+import { TokrizeHeader } from "../../../common/Header";
 import { ControllerControlDrawer } from "../details/ControllerControlDrawer";
 import { useLocation } from "react-router-dom";
 import { ControlsList } from "../list/ControlsList";
@@ -56,7 +56,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export function ControllerHome() {
-  usePageTitle("Nouveau contrôle - Mobilic");
+  usePageTitle("Nouveau contrôle - Tokrize");
   const classes = useStyles();
   const store = useStoreSyncedWithLocalStorage();
   const location = useLocation();
@@ -90,7 +90,7 @@ export function ControllerHome() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         className={`${classes.container} ${classes.whiteSection}`}
         maxWidth="xl"
@@ -132,7 +132,7 @@ export function ControllerHome() {
           marginBottom={2}
         >
           <ControllerHomeCard
-            text={"QR Code Mobilic présenté"}
+            text={"QR Code Tokrize présenté"}
             icon={"fr-icon-qr-code-fill"}
             link={CONTROLLER_ROUTE_PREFIX + "/scan"}
           />

@@ -25,7 +25,7 @@ export function TechnicalIncidentAlert({ incidents }) {
   return (
     <Notice
       type="warning"
-      title={`Des dysfonctionnements techniques ont affecté Mobilic le ${dates}`}
+      title={`Des dysfonctionnements techniques ont affecté Tokrize le ${dates}`}
       description={
         <>
           <Box component="span" sx={{ display: "block" }}>

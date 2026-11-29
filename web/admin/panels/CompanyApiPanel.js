@@ -284,7 +284,7 @@ export default function CompanyApiPanel({ company }) {
         description={
           <>
             Vous pouvez communiquer votre identifiant de société "{company.id}"
-            à votre éditeur, afin qu'il puisse utiliser l'API Mobilic.
+            à votre éditeur, afin qu'il puisse utiliser l'API Tokrize.
           </>
         }
         className={localClasses.noticeSpacing}

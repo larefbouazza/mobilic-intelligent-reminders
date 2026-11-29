@@ -1,17 +1,17 @@
 import React from "react";
 import { ManagerImage, WorkerImage } from "common/utils/icons";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { RoleCard } from "../common/RoleCard";
 import { RoleSelection } from "../common/RoleSelection";
 import { usePageTitle } from "../common/UsePageTitle";
 import { Main } from "../common/semantics/Main";
 
 export function SignupSelection() {
-  usePageTitle("Inscription - Mobilic");
+  usePageTitle("Inscription - Tokrize");
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <RoleSelection title="Quel est votre métier ?">
           <RoleCard

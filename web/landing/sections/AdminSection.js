@@ -9,11 +9,11 @@ import AdminSvg from "common/assets/images/landing/self-training.svg";
 import SoftwareSvg from "common/assets/images/landing/flow-settings.svg";
 import { Box } from "@mui/material";
 import { LinkButton } from "../../common/LinkButton";
-import { MOBILIC_BLUE } from "common/utils/theme";
+import { TOKRIZE_BLUE } from "common/utils/theme";
 
 const useStyles = makeStyles((theme) => ({
   highlightedText: {
-    color: MOBILIC_BLUE,
+    color: TOKRIZE_BLUE,
   },
   imageContainer: {
     position: "absolute",
@@ -43,7 +43,7 @@ export function AdminSection() {
       <InnerContainer>
         <Typography variant="h3" component="h2" mb={{ xs: 4, sm: 6 }}>
           Je suis <span className={classes.highlightedText}>gestionnaire</span>,
-          comment démarrer avec Mobilic ?
+          comment démarrer avec Tokrize ?
         </Typography>
         <Stack
           direction={{ xs: "column", lg: "row" }}
@@ -56,30 +56,30 @@ export function AdminSection() {
             background
             desc={
               <ul>
-                <li>Je crée mon compte Mobilic</li>
+                <li>Je crée mon compte Tokrize</li>
                 <li>
                   J’invite mes salariés et ils saisissent leur temps de travail
                 </li>
                 <li>
                   Je suis les temps de travail de mes salariés depuis mon espace
-                  Mobilic et je les valide
+                  Tokrize et je les valide
                 </li>
               </ul>
             }
-            imageAlt="J’utilise Mobilic directement"
+            imageAlt="J’utilise Tokrize directement"
             imageComponent={ImageContainer(AdminSvg)}
             size="medium"
-            title="J’utilise Mobilic directement"
+            title="J’utilise Tokrize directement"
             titleAs="h3"
             footer={
               <LinkButton
                 priority="primary"
                 size="medium"
-                to="https://mobilic.beta.gouv.fr/signup/role_selection"
+                to="/signup/role_selection"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Créer mon espace Mobilic
+                Créer mon espace Tokrize
               </LinkButton>
             }
             className="blue"
@@ -97,8 +97,8 @@ export function AdminSection() {
             background
             desc={
               <ul>
-                <li>Je crée mon compte Mobilic</li>
-                <li>J'interconnecte mon logiciel métier avec Mobilic</li>
+                <li>Je crée mon compte Tokrize</li>
+                <li>J'interconnecte mon logiciel métier avec Tokrize</li>
                 <li>
                   Les saisies sur mon logiciel métier sont automatiquement
                   synchronisées (pas de double saisie)
@@ -111,7 +111,7 @@ export function AdminSection() {
               <LinkButton
                 priority="primary"
                 size="medium"
-                to="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/substituer-mobilic-avec-un-logiciel-metier-interconnexion"
+                to="/legal-notices"
                 target="_blank"
                 rel="noopener noreferrer"
               >

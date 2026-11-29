@@ -14,14 +14,14 @@ import { Box } from "@mui/material";
 function getEmbeddedCodes(companyBadgeUrl) {
   if (!companyBadgeUrl) return { iframe: "", image: "", script: "" };
 
-  const altText = "Certificat Mobilic de l'entreprise";
+  const altText = "Certificat Tokrize de l'entreprise";
 
   return {
     iframe: `<iframe src="${companyBadgeUrl}" width="150" height="150" frameborder="0" style="border: none;" title="${altText}"></iframe>`,
 
     image: `<img src="${companyBadgeUrl}" alt="${altText}" width="150" height="150" />`,
 
-    html: `<a href="https://mobilic.beta.gouv.fr" target="_blank" rel="noopener">
+    html: `<a href="https://tokrize.com" target="_blank" rel="noopener">
   <img src="${companyBadgeUrl}" alt="${altText}" width="150" height="150" />
 </a>`
   };
@@ -103,7 +103,7 @@ export default function CertificateBadgeEmbedModal({
     <Modal
       open={open}
       handleClose={onClose}
-      title="Valorisez votre certificat Mobilic sur votre site internet"
+      title="Valorisez votre certificat Tokrize sur votre site internet"
       content={
         <Box>
           <div className={cx(fr.cx("fr-mb-4w"))}>
@@ -126,7 +126,7 @@ export default function CertificateBadgeEmbedModal({
                 <span>
                   Consultez notre{" "}
                   <a
-                    href="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/comment-afficher-le-certificat-sur-mon-site-internet"
+                    href="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/comment-afficher-le-certificat-sur-mon-site-internet"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={cx(fr.cx("fr-link"))}
@@ -170,7 +170,7 @@ export default function CertificateBadgeEmbedModal({
                 >
                   <img
                     src={companyBadgeUrl}
-                    alt={"Certificat Mobilic de l'entreprise"}
+                    alt={"Certificat Tokrize de l'entreprise"}
                     style={{
                       width: "250px",
                       height: "200px",

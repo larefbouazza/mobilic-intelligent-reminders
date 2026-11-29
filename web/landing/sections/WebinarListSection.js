@@ -18,11 +18,11 @@ export function WebinarListSection() {
       <InnerContainer>
         <Stack direction="column" rowGap={2}>
           <Typography variant="h3" component="h2">
-            Découvrez Mobilic lors d’un webinaire
+            Découvrez Tokrize lors d’un webinaire
           </Typography>
           <Typography>
             Inscrivez-vous à l’un de nos webinaires pour assister à une
-            démonstration de l’usage de Mobilic et obtenir toutes les réponses à
+            démonstration de l’usage de Tokrize et obtenir toutes les réponses à
             vos questions :
           </Typography>
           <WebinarList

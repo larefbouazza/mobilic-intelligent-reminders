@@ -46,7 +46,7 @@ const useStyles = makeStyles((theme) => ({
 const MIN_DISPLAYED_ROWS_BEFORE_AUTO_LOAD = 20;
 
 function ActivitiesPanel() {
-  usePageTitle("Activités - Mobilic");
+  usePageTitle("Activités - Tokrize");
   const adminStore = useAdminStore();
   const { trackEvent } = useMatomo();
   const { users, teams } = adminStore.activitiesFilters;

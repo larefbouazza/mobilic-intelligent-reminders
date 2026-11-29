@@ -16,7 +16,7 @@ import { HTTP_QUERIES } from "common/utils/apiQueries/httpQueries";
 
 // Value AND label must match ControlType enum from API
 export const CONTROL_TYPES = {
-  MOBILIC: { value: "mobilic", label: "Mobilic" },
+  MOBILIC: { value: "tokrize", label: "Tokrize" },
   LIC_PAPIER: { value: "lic_papier", label: "LIC papier" },
   NO_LIC: { value: "sans_lic", label: "Pas de LIC" }
 };

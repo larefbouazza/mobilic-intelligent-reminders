@@ -9,7 +9,7 @@ export function entryLabel(entry) {
 export default function ListInput({
   list,
   removeEntry = list.removeEntry,
-  inputLabel = "Adresses e-mail ou identifiants Mobilic",
+  inputLabel = "Adresses e-mail ou identifiants Tokrize",
   inputHintText = "Exemple : prenom.nom@domaine.fr ou 123456789. Séparez les entrées par un espace, une virgule ou un point-virgule.",
 }) {
   return (

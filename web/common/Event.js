@@ -49,7 +49,7 @@ export function Event({
 
   const displayName = authorName
     || (submitter ? formatPersonName(submitter) : null)
-    || (isAutomatic ? "Mobilic" : formatPersonName(store.userInfo()));
+    || (isAutomatic ? "Tokrize" : formatPersonName(store.userInfo()));
 
   return (
     <ListItem disableGutters>

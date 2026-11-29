@@ -65,12 +65,12 @@ import { ExportsProvider } from "./admin/utils/contextExports";
 import { StoreMissionsContextProvider } from "common/store/contextMissions";
 
 const matomo = createInstance({
-  urlBase: "https://stats.beta.gouv.fr",
+  urlBase: "https://tokrize.com",
   siteId: 75,
   // userId: 'UIDC2DH', // optional, default value: `undefined`.
   // trackerUrl: 'https://LINK.TO.DOMAIN/tracking.php', // optional, default value: `${urlBase}matomo.php`
   // srcUrl: 'https://LINK.TO.DOMAIN/tracking.js', // optional, default value: `${urlBase}matomo.js`
-  disabled: !process.env.REACT_APP_MATOMO,
+  disabled: true,
   heartBeat: {
     // optional, enabled by default
     active: true, // optional, default value: true
@@ -361,7 +361,7 @@ function RootComponent() {
       <ChangeGenderModal
         open={!!(store.userId() && shouldSeeGenderModal)}
         buttonLabel="Valider"
-        title="Veuillez indiquer votre sexe pour continuer à utiliser Mobilic"
+        title="Veuillez indiquer votre sexe pour continuer à utiliser Tokrize"
         showExplanation
       />
       {store.userId() && shouldUpdatePassword() && <UpdatePasswordModal />}

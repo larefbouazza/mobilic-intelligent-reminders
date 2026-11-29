@@ -83,7 +83,7 @@ export default function InviteSingleEmployeeModal({
       content={
         <div className={classes.form}>
           <Input
-            label="Adresse e-mail ou identifiant Mobilic"
+            label="Adresse e-mail ou identifiant Tokrize"
             hintText="Exemple : prenom.nom@domaine.fr ou 123456789"
             nativeInputProps={{
               value: idOrEmail,

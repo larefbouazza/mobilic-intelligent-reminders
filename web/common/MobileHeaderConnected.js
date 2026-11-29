@@ -1,8 +1,7 @@
 import React from "react";
 import { makeStyles } from "@mui/styles";
 import { Link } from "./LinkButton";
-import MobilicLogoWithText from "common/assets/images/mobilic-logo-with-text.svg";
-import MarianneLogo from "common/assets/images/marianne.svg";
+import TokrizeLogo from "common/assets/images/tokrize-logo.svg";
 
 const useStyles = makeStyles((theme) => ({
     header: {
@@ -41,8 +40,7 @@ export const MobileHeaderConnected = ({ openNavigationMenu, homePath, open, disa
   return (
     <header className={`${classes.header} fr-header fr-px-2w fr-py-2w`}>
       <Link to={homePath} className={classes.logoSection} underline="none">
-        <img src={MarianneLogo} alt="Marianne" />
-        <img src={MobilicLogoWithText} alt="Mobilic" />
+        <img src={TokrizeLogo} alt="Tokrize Temps Pro" style={{ height: "3.25rem", width: "auto" }} />
       </Link>
       {!disableMenu && (
         <button

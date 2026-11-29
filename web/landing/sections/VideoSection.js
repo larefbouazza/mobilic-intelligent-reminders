@@ -20,7 +20,7 @@ const useStyles = makeStyles((theme) => ({
 const Title = () => {
   return (
     <Typography variant="h3" component="h2">
-      À qui s'adresse Mobilic ?
+      À qui s'adresse Tokrize ?
     </Typography>
   );
 };
@@ -36,7 +36,7 @@ const ListItemIcon = () => (
 export function VideoSection() {
   const classes = useStyles();
 
-  const { id, title } = VIDEOS.Home_Mobilic;
+  const { id, title } = VIDEOS.Home_Tokrize;
   return (
     <OuterContainer grayBackground>
       <InnerContainer>
@@ -73,7 +73,7 @@ export function VideoSection() {
               </Typography>
               <Typography component="div">
                 <span style={{ fontWeight: 500 }}>
-                  Mettre en place Mobilic c’est :
+                  Mettre en place Tokrize c’est :
                 </span>
                 <ul style={{ listStyle: "none", paddingLeft: 0 }}>
                   <li>
@@ -97,7 +97,7 @@ export function VideoSection() {
                   size="medium"
                   className={classes.linkButton}
                 >
-                  Découvrir Mobilic lors d’un webinaire
+                  Découvrir Tokrize lors d’un webinaire
                 </LinkButton>
               )
             }
@@ -110,7 +110,7 @@ export function VideoSection() {
             rowGap={2}
           >
             <Typography component="h3" fontSize="1.25rem" fontWeight="700">
-              Mobilic, c’est quoi ?
+              Tokrize, c’est quoi ?
             </Typography>
             <Box position="relative" maxWidth="356px" minHeight="310px">
               <VideoFrame id={id} title={title} aspectRatio="1/1" />

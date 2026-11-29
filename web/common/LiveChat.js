@@ -4,13 +4,12 @@ import PropTypes from "prop-types";
 import { makeStyles } from "@mui/styles";
 import IconButton from "@mui/material/IconButton";
 import CloseIcon from "@mui/icons-material/Close";
-import MobilicChatIcon from "common/assets/images/mobilic-logo-filled.svg";
 
 const BREVO_CONV_ID = process.env.REACT_APP_BREVO_CONV_ID;
 
 const BREVO_Z_INDEX = 4000;
-const MOBILIC_CHAT_ICON_Z_INDEX = BREVO_Z_INDEX + 1;
-const CLOSE_BUTTON_Z_INDEX = MOBILIC_CHAT_ICON_Z_INDEX + 1;
+const TOKRIZE_CHAT_ICON_Z_INDEX = BREVO_Z_INDEX + 1;
+const CLOSE_BUTTON_Z_INDEX = TOKRIZE_CHAT_ICON_Z_INDEX + 1;
 const CLOSE_BUTTON_SIZE = 20;
 const CLOSE_BUTTON_BOTTOM = 68;
 const CLOSE_BUTTON_OFFSET = 20;
@@ -37,35 +36,30 @@ const useStyles = makeStyles(theme => ({
   closeIcon: {
     fontSize: "1rem"
   },
-  mobilicChatIcon: {
+  tokrizeChatIcon: {
     position: "relative",
     backgroundColor: CHAT_BUTTON_BG_COLOR,
-    zIndex: MOBILIC_CHAT_ICON_Z_INDEX,
+    zIndex: TOKRIZE_CHAT_ICON_Z_INDEX,
     width: "60px",
     height: "60px",
     cursor: "pointer",
     borderRadius: "100%",
     "&:before": {
-      content: '""',
+      content: '"💬"',
+      display: "grid",
+      placeItems: "center",
+      fontSize: "1.5rem",
       position: "absolute",
       inset: 0,
       backgroundColor: CHAT_ICON_COLOR,
-      webkitmaskImage: `url(${MobilicChatIcon})`,
-      webkitmaskRepeat: "no-repeat",
-      webkitmaskPosition: "center",
-      webkitmaskSize: "30px",
-      maskImage: `url(${MobilicChatIcon})`,
-      maskRepeat: "no-repeat",
-      maskPosition: "center",
-      maskSize: "30px",
     }
   },
-  mobilicChatIconRight: {
+  tokrizeChatIconRight: {
     position: "fixed",
     right: "20px",
     bottom: "20px",
   },
-  mobilicChatIconLeft: {
+  tokrizeChatIconLeft: {
     position: "fixed",
     left: "20px",
     bottom: "20px",
@@ -92,8 +86,7 @@ export const LiveChat = ({ userId, userInfo, position = 'br', open = false }) =>
       firstName,
       lastName,
       phone,
-      mobilic_id: userId ? String(userId) : null,
-      metabase_link: userId ? `https://metabase.mobilic.beta.gouv.fr/dashboard/6?id=${userId}` : null,
+      tokrize_id: userId ? String(userId) : null,
     });
   };
 
@@ -186,7 +179,7 @@ export const LiveChat = ({ userId, userInfo, position = 'br', open = false }) =>
       <button
         type="button"
         aria-label="Ouvrir le chat"
-        className={`${classes.mobilicChatIcon} ${position === 'bl' ? classes.mobilicChatIconLeft : classes.mobilicChatIconRight}`}
+        className={`${classes.tokrizeChatIcon} ${position === 'bl' ? classes.tokrizeChatIconLeft : classes.tokrizeChatIconRight}`}
         onClick={openChat}
       />
     </>

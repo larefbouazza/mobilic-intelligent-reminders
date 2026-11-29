@@ -22,7 +22,7 @@ export function isSupportEvent(event) {
 }
 
 export function getEventAuthorName(event) {
-  if (isSupportEvent(event)) return "Mobilic (assistance utilisateur)";
+  if (isSupportEvent(event)) return "Tokrize (assistance utilisateur)";
   return event.submitter ? formatPersonName(event.submitter) : null;
 }
 

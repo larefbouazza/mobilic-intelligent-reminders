@@ -81,7 +81,7 @@ export const REGULATION_RULES = {
     computation: (
       <>
         <p>
-          Pour vérifier le respect de la règle Mobilic prend en compte le temps
+          Pour vérifier le respect de la règle Tokrize prend en compte le temps
           de travail total depuis le dernier repos journalier/hebdomadaire (au
           moins 10 heures) avant la journée et le premier repos après.
         </p>
@@ -90,7 +90,7 @@ export const REGULATION_RULES = {
           activités du jour précédent ou du jour suivant.
         </p>
         <p>
-          Dans le cas d'un repos journalier au milieu de la journée Mobilic
+          Dans le cas d'un repos journalier au milieu de la journée Tokrize
           divise le total en deux (avant et après le repos) et vérifie le
           respect sur chacune des durées.
         </p>
@@ -169,7 +169,7 @@ export const REGULATION_RULES = {
     computation: (
       <>
         <p>
-          Pour vérifier le respect de la règle Mobilic prend en compte toutes
+          Pour vérifier le respect de la règle Tokrize prend en compte toutes
           les activités depuis le dernier repos journalier/hebdomadaire (au
           moins 10 heures) avant la journée et le premier repos après.
         </p>
@@ -178,13 +178,13 @@ export const REGULATION_RULES = {
           suivant.
         </p>
         <p>
-          Mobilic vérifie que l'amplitude totale des activités ne dépasse pas 14
+          Tokrize vérifie que l'amplitude totale des activités ne dépasse pas 14
           heures (pour assurer qu'il y a bien un repos de 10 heures toutes les
           24 heures) et vérifie le respect des temps de pauses en fonction du
           temps de travail total.
         </p>
         <p>
-          En cas de repos journalier au milieu de la journée Mobilic effectue
+          En cas de repos journalier au milieu de la journée Tokrize effectue
           ces vérifications sur le groupe d'activités avant le repos et sur
           celui après.
         </p>
@@ -335,12 +335,12 @@ export const REGULATION_RULES = {
     computation: (
       <>
         <p>
-          Pour vérifier le respect de la règle Mobilic considère toutes les
+          Pour vérifier le respect de la règle Tokrize considère toutes les
           activités de la semaine et s'assure qu'il y a au moins un jour sans
           aucune activité entre 0h00 et 23h59.
         </p>
         <p>
-          Mobilic vérifie également qu'au moins 34 heures se sont écoulées entre
+          Tokrize vérifie également qu'au moins 34 heures se sont écoulées entre
           la dernière activité de la semaine précédente et la première activité
           de la semaine, ou alors qu'un repos d'au moins 34 heures a été pris au
           milieu de la semaine.

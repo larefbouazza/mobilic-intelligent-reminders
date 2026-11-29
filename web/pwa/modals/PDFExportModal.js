@@ -67,7 +67,7 @@ export default function PDFExportModal({
         <>
           <Typography gutterBottom>
             Vous pouvez exporter au format PDF votre{" "}
-            <strong>relevé d'heures</strong> Mobilic sur les 3 dernières années.
+            <strong>relevé d'heures</strong> Tokrize sur les 3 dernières années.
             Chaque export peut contenir 12 mois maximum.
           </Typography>
           <Grid spacing={4} container className={classes.subtitle}>

@@ -67,7 +67,7 @@ export default function UpdateNbWorkerModal() {
       content={
         <>
           <NbWorkersInput
-            label="Veuillez renseigner le nombre de salariés concernés par Mobilic:"
+            label="Veuillez renseigner le nombre de salariés concernés par Tokrize:"
             value={newNbWorkers}
             onChangeValue={setNewNbWorkers}
             required={false}

@@ -45,9 +45,8 @@ export default function ChangeGenderModal({
         >
           {showExplanation && (
             <p>
-              Ce renseignement est nécessaire dans le cadre d’une étude menée
-              par le ministère chargé des Transports visant à quantifier la part
-              d’hommes et de femmes dans le transport routier léger.
+              Ce renseignement est facultatif et sert uniquement à produire
+              des statistiques internes agrégées lorsque cette fonction est activée.
             </p>
           )}
           <GenderSelect

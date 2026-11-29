@@ -5,7 +5,7 @@ import Typography from "@mui/material/Typography";
 import { Alert } from "@codegouvfr/react-dsfr/Alert";
 import { Button } from "@codegouvfr/react-dsfr/Button";
 import { fr } from "@codegouvfr/react-dsfr";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { Main } from "../common/semantics/Main";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
 import { usePageTitle } from "../common/UsePageTitle";
@@ -24,7 +24,7 @@ const mentionGrey = fr.colors.decisions.text.mention.grey.default;
 const titleGrey = fr.colors.decisions.text.title.grey.default;
 
 export default function NotificationsAdmin() {
-  usePageTitle("Support - Notifications - Mobilic");
+  usePageTitle("Support - Notifications - Tokrize");
   const api = useApi();
   const store = useStoreSyncedWithLocalStorage();
   const history = useHistory();
@@ -85,7 +85,7 @@ export default function NotificationsAdmin() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           <Container maxWidth="lg">
@@ -114,7 +114,7 @@ export default function NotificationsAdmin() {
                   maxLength: 500,
                   rows: 2,
                   placeholder:
-                    "Pour recevoir des informations de la part de Mobilic, cliquez sur le bouton suivant :"
+                    "Pour recevoir des informations de la part de Tokrize, cliquez sur le bouton suivant :"
                 }}
               />
               <Button

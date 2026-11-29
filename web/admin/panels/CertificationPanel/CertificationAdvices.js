@@ -32,7 +32,7 @@ const getSubtitle = (medal, isCertified) => {
 const ITEMS_NOT_CERTIFIED = (
   <>
     <li>
-      Aidez vos salariés à prendre en main Mobilic en leur fournissant de la{" "}
+      Aidez vos salariés à prendre en main Tokrize en leur fournissant de la{" "}
       <ExternalLink url="/resources/driver" text="documentation" />
       &nbsp;;
     </li>
@@ -45,9 +45,9 @@ const ITEMS_NOT_CERTIFIED = (
       seuils réglementaires, respect du droit du travail&nbsp;;
     </li>
     <li>
-      L'équipe Mobilic est disponible en visioconférence pour plus de conseils :{" "}
+      L'équipe Tokrize est disponible en visioconférence pour plus de conseils :{" "}
       <ExternalLink
-        url="https://calendly.com/kelly-heau-mobilic/30min?month=2025-06"
+        url="https://calendly.com/kelly-heau-tokrize/30min?month=2025-06"
         text="prendre rendez-vous"
       />
       .
@@ -58,16 +58,16 @@ const ITEMS_NOT_CERTIFIED = (
 const ITEMS_MEDALS = {
   BRONZE: (
     <>
-      <li>Formez vos salariés à l’usage de Mobilic&nbsp;;</li>
+      <li>Formez vos salariés à l’usage de Tokrize&nbsp;;</li>
       <li>
-        Assurez-vous en début de journée qu’ils aient bien lancé Mobilic
+        Assurez-vous en début de journée qu’ils aient bien lancé Tokrize
         (information vérifiable depuis l’onglet “Activités” de votre
         espace)&nbsp;;
       </li>
       <li>
         Renseignez-vous sur{" "}
         <ExternalLink
-          url="https://mobilic.beta.gouv.fr/resources/regulations"
+          url="https://tokrize.com/resources/regulations"
           text="la réglementation en vigueur"
         />
         .
@@ -91,7 +91,7 @@ const ITEMS_MEDALS = {
     <>
       <li>
         Chaque fois que vous communiquez avec vos salariés dans la journée,
-        demandez-leur s’ils ont bien mis à jour Mobilic&nbsp;;
+        demandez-leur s’ils ont bien mis à jour Tokrize&nbsp;;
       </li>
       <li>
         Réservez la modification des missions aux oublis ou aux erreurs des

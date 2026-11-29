@@ -23,7 +23,7 @@ import trackAds from "common/utils/trackAds";
 import { hasGoogleAdsConsent } from "common/utils/cookie";
 
 export function CompanySignup() {
-  usePageTitle("Inscription de l'entreprise - Mobilic");
+  usePageTitle("Inscription de l'entreprise - Tokrize");
   const api = useApi();
   const history = useHistory();
   const location = useLocation();

@@ -1,8 +1,8 @@
-# Mobilic — intelligent reminders (experimental frontend)
+# Tokrize Temps Pro — intelligent reminders (experimental frontend)
 
 The frontend part of the experimental reminder feature is opt-in and off by
 default. It adds company-admin settings, a preventive-alert audit panel, and
-three optional Web Push actions with icons for each worker reminder. Existing Mobilic activity and authentication flows
+three optional Web Push actions with icons for each worker reminder. Existing Tokrize activity and authentication flows
 remain the source of truth.
 
 ## Validate locally
@@ -24,7 +24,7 @@ the equivalent validation.
 ## Safety contract
 
 - The feature flag is false by default.
-- The browser notification opens a normal Mobilic deep link; it does not run a
+- The browser notification opens a normal Tokrize deep link; it does not run a
   mutation from the lock screen.
 - Break reminders expose three icon actions: start the break, remind later, or
   confirm that the break was already taken. Android and iOS may render the

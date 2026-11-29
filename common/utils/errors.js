@@ -126,7 +126,7 @@ export function defaultFormatGraphQLApiError(graphQLError, store) {
       case "ERROR_WHILE_REGISTERING_USER":
         return "Une erreur interne s'est produite ou l'adresse email est déjà utilisée.";
       case "FC_USER_ALREADY_REGISTERED":
-        return "L'utilisateur est déjà inscrit sur Mobilic.";
+        return "L'utilisateur est déjà inscrit sur Tokrize.";
       case "ACTIVITY_EXIST_AFTER_EMPLOYMENT_END_DATE":
         return "Détachement impossible à cette date. Vérifiez que le salarié n'a pas d'activités en cours ou d'activités après la date choisie.";
       case "EMPLOYMENT_ALREADY_TERMINATED":
@@ -213,7 +213,7 @@ export function defaultFormatGraphQLApiError(graphQLError, store) {
       case "USER_SELF_TERMINATE_EMPLOYMENT":
         return "L'action de mettre fin à votre rattachement ne peut être effectuée que par un autre gestionnaire.";
       case "INVALID_CONTROL_TOKEN":
-        return "Le QR Code n'a pas été reconnu par Mobilic.";
+        return "Le QR Code n'a pas été reconnu par Tokrize.";
       case "ACTIVITY_OUTSIDE_EMPLOYMENT_EMPLOYEE":
         return "Vous ne pouvez pas enregistrer des activités en dehors de votre période de rattachement.";
       case "ACTIVITY_OUTSIDE_EMPLOYMENT_ADMIN":
@@ -223,7 +223,7 @@ export function defaultFormatGraphQLApiError(graphQLError, store) {
       case "USER_NOT_EMPLOYED_BY_COMPANY_ANYMORE_ADMIN":
         return "Vous ne pouvez pas effectuer cette opération car le salarié n'est plus rattaché à la société.";
       case "EMPLOYMENT_CLIENT_LINK_ALREADY_ACCEPTED":
-        return "Vous avez déjà accordé les droits d'accès à votre compte Mobilic.";
+        return "Vous avez déjà accordé les droits d'accès à votre compte Tokrize.";
       case "EMPLOYMENT_CLIENT_LINK_EXPIRED":
         return "Le lien a expiré. Contactez votre éditeur de logiciel afin de recevoir un nouveau mail de connexion.";
       case "EMPLOYMENT_CLIENT_LINK_NOT_FOUND":
@@ -232,10 +232,10 @@ export function defaultFormatGraphQLApiError(graphQLError, store) {
         return "Connexion impossible : vous n'avez pas les autorisations nécessaires.";
       case "AGENT_CONNECT_ORGANIZATIONAL_UNIT_NOT_FOUND_ERROR":
         return {
-          message: `Vous n'êtes pas autorisé(e) à créer un compte Mobilic contrôleur. Si vous faites partie de l’inspection du travail, veuillez suivre la procédure décrite dans la notice d’utilisation disponible sur :`,
+          message: `Vous n'êtes pas autorisé(e) à créer un compte Tokrize contrôleur. Si vous faites partie de l’inspection du travail, veuillez suivre la procédure décrite dans la notice d’utilisation disponible sur :`,
           link: {
-            url: "https://mobilic.beta.gouv.fr/resources/controller",
-            text: "https://mobilic.beta.gouv.fr/resources/controller"
+            url: "https://tokrize.com/resources/controller",
+            text: "https://tokrize.com/resources/controller"
           }
         };
       case CONTROL_WITH_SAME_CONTROL_TIME_ERROR_CODE:

@@ -1,7 +1,7 @@
 import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { makeStyles } from "@mui/styles";
 import { PaperContainerTitle } from "../common/PaperContainer";
 import {
@@ -27,7 +27,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export default function LoginController() {
-  usePageTitle("Connexion Agent - Mobilic");
+  usePageTitle("Connexion Agent - Tokrize");
   const classes = useStyles();
 
   const clickAgentConnect = () => {
@@ -37,7 +37,7 @@ export default function LoginController() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <Container
           className="centered"
@@ -61,8 +61,8 @@ export default function LoginController() {
             }}
             description={
               <>
-                Vous n'avez pas de compte Mobilic à créer. ProConnect vous
-                permet de vous connecter à Mobilic avec votre compte Cerbère
+                Vous n'avez pas de compte Tokrize à créer. ProConnect vous
+                permet de vous connecter à Tokrize avec votre compte Cerbère
               </>
             }
           />

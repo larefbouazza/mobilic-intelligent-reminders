@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import { makeStyles } from "@mui/styles";
 import { useApi } from "common/utils/api";
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { useSnackbarAlerts } from "../common/Snackbar";
 import { PaperContainer, PaperContainerTitle } from "../common/PaperContainer";
 import { useLocation } from "react-router-dom";
@@ -40,7 +40,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export function SyncEmployeeValidation() {
-  usePageTitle("Rattachement Compte - Mobilic");
+  usePageTitle("Rattachement Compte - Tokrize");
   const classes = useStyles();
   const api = useApi();
   const alerts = useSnackbarAlerts();
@@ -154,7 +154,7 @@ export function SyncEmployeeValidation() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Typography color="error" mt={4}>
         {apiError}
       </Typography>
@@ -168,7 +168,7 @@ export function SyncEmployeeValidation() {
               </Typography>
               {hasCreatedAccount && (
                 <Typography>
-                  Votre compte Mobilic a bien été créé avec l'adresse mail
+                  Votre compte Tokrize a bien été créé avec l'adresse mail
                   suivante : {email}.
                 </Typography>
               )}
@@ -220,7 +220,7 @@ export function SyncEmployeeValidation() {
                     <ul>
                       {mustAcceptEmploymentCreation && (
                         <li>
-                          Le rattachement de votre compte Mobilic à l'entreprise{" "}
+                          Le rattachement de votre compte Tokrize à l'entreprise{" "}
                           <strong>{companyName}</strong>
                         </li>
                       )}

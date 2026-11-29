@@ -17,7 +17,7 @@ import PauseCircleFilledIcon from "@mui/icons-material/PauseCircleFilled";
 const useStyles = makeStyles(theme => ({
   page: {
     minHeight: "100vh",
-    background: "linear-gradient(160deg, #2f80ed 0%, #2766c4 100%)",
+    background: "linear-gradient(160deg, #0b7285 0%, #0f4c5c 100%)",
     color: "white",
     display: "flex",
     flexDirection: "column"
@@ -41,7 +41,7 @@ const useStyles = makeStyles(theme => ({
     background: "white",
     color: "#172b4d",
     padding: theme.spacing(2),
-    minHeight: 128,
+    minHeight: 142,
     textAlign: "center",
     transition: "transform .15s ease, box-shadow .15s ease",
     "&:hover, &:focus-visible": {
@@ -50,16 +50,8 @@ const useStyles = makeStyles(theme => ({
     }
   },
   icon: {
-    color: "#2f80ed",
-    fontSize: "2.5rem"
-  },
-  secondaryAction: {
-    color: "white",
-    border: "1px solid rgba(255,255,255,.8)",
-    borderRadius: 18,
-    padding: theme.spacing(1.5),
-    minHeight: 66,
-    textAlign: "center"
+    color: "#0b7285",
+    fontSize: "2.75rem"
   },
   safety: {
     marginTop: theme.spacing(3),
@@ -71,9 +63,14 @@ const useStyles = makeStyles(theme => ({
 function ActionCard({ icon: Icon, label, onClick }) {
   const classes = useStyles();
   return (
-    <ButtonBase className={classes.action} onClick={onClick} focusRipple>
+    <ButtonBase
+      className={classes.action}
+      onClick={onClick}
+      focusRipple
+      aria-label={label}
+    >
       <Stack spacing={0.5} alignItems="center" sx={{ width: "100%" }}>
-        <Icon className={classes.icon} />
+        <Icon className={classes.icon} aria-hidden="true" />
         <Typography fontWeight={700}>{label}</Typography>
       </Stack>
     </ButtonBase>
@@ -92,12 +89,12 @@ export default function IntelligentReminderGate({
   const isStart = kind === "service-start";
   const isEnd = kind === "service-end";
   const title = isStart
-    ? "Il est temps de commencer votre service."
+    ? "Commencer le travail"
     : isEnd
-    ? "Avez-vous terminé votre service ?"
+    ? "Fin de journée"
     : kind === "break-resume"
-    ? "Votre pause prévue est terminée."
-    : "Il est temps de prendre votre pause.";
+    ? "Fin de pause"
+    : "Prendre une pause";
 
   const choose = action => {
     if (action === "start" && onStartMission) onStartMission();
@@ -115,51 +112,37 @@ export default function IntelligentReminderGate({
     >
       <Box className={classes.page} role="dialog" aria-modal="true">
         <Box className={classes.header}>
-          <Typography variant="overline">MOBILIC · RAPPEL IMPORTANT</Typography>
+          <Typography variant="overline">TOKRIZE · RAPPEL IMPORTANT</Typography>
           <Typography variant="h4" fontWeight={700}>
             {title}
           </Typography>
           {selectedAction && (
             <Typography variant="body2" sx={{ mt: 1 }}>
-              Action sélectionnée depuis la notification : {selectedAction}
+              Choix : {selectedAction}
             </Typography>
           )}
         </Box>
         <DialogContent className={classes.content}>
           {isStart ? (
-            <Stack spacing={2}>
-              <Typography align="center">
-                Choisissez l’action qui correspond à votre situation réelle.
-                Cette fenêtre reste affichée jusqu’à votre choix.
-              </Typography>
+            <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
               <ActionCard
                 icon={PlayArrowIcon}
-                label="Commencer une mission"
+                label="Mission"
                 onClick={() => choose("start")}
               />
               <ActionCard
                 icon={ExploreIcon}
-                label="Démarrer une tournée"
+                label="Tournée"
                 onClick={() => choose("start")}
               />
-              <ButtonBase
-                className={classes.secondaryAction}
+              <ActionCard
+                icon={EventBusyIcon}
+                label="Pas aujourd'hui"
                 onClick={() => choose("not-working")}
-                focusRipple
-              >
-                <Stack direction="row" spacing={1} justifyContent="center" alignItems="center" sx={{ width: "100%" }}>
-                  <EventBusyIcon />
-                  <Typography>Je ne travaille pas aujourd’hui</Typography>
-                </Stack>
-              </ButtonBase>
+              />
             </Stack>
           ) : (
             <Stack spacing={2}>
-              <Typography align="center">
-                Sélectionnez une seule action. Le rappel disparaîtra après
-                votre choix et Mobilic vérifiera l’état avant d’ouvrir le flux
-                original.
-              </Typography>
               <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
                 <ActionCard
                   icon={isEnd ? CheckCircleIcon : PauseCircleFilledIcon}

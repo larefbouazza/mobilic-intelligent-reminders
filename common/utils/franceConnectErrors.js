@@ -51,13 +51,13 @@ export const FRANCE_CONNECT_ERROR_MESSAGES = {
   no_account: {
     title: "Compte requis",
     message:
-      "Vous n'avez pas encore de compte Mobilic. Cliquez sur le bouton ci-dessous pour vous inscrire.",
+      "Vous n'avez pas encore de compte Tokrize. Cliquez sur le bouton ci-dessous pour vous inscrire.",
     type: "info"
   },
   user_already_registered: {
     title: "Compte existant",
     message:
-      "Vous avez déjà un compte Mobilic. Cliquez sur le bouton ci-dessous pour vous connecter.",
+      "Vous avez déjà un compte Tokrize. Cliquez sur le bouton ci-dessous pour vous connecter.",
     type: "info"
   },
   default: {

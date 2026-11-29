@@ -6,7 +6,7 @@ import {
 import { makeStyles } from "@mui/styles";
 import Container from "@mui/material/Container";
 import { formatPersonName } from "common/utils/coworkers";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Section } from "../../common/Section";
 import Grid from "@mui/material/Grid";
 import { InfoItem } from "../InfoField";
@@ -72,7 +72,7 @@ function NoEmploymentAlert() {
 }
 
 export default function Home() {
-  usePageTitle("Mes Informations - Mobilic");
+  usePageTitle("Mes Informations - Tokrize");
   const classes = useStyles();
 
   const store = useStoreSyncedWithLocalStorage();
@@ -111,7 +111,7 @@ export default function Home() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main>
         <PaperContainer>
           <Container

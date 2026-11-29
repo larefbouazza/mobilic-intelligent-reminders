@@ -12,11 +12,11 @@ export default function WebinarsModal({ open, handleClose, handleSubmit }) {
     <Modal
       open={open}
       handleClose={handleClose}
-      title="Prochains webinaires Mobilic"
+      title="Prochains webinaires Tokrize"
       content={
         <>
           Inscrivez-vous à l’un de nos webinaires pour assister à une
-          démonstration de l’usage de Mobilic et obtenir toutes les réponses à
+          démonstration de l’usage de Tokrize et obtenir toutes les réponses à
           vos questions :
           {!cantDisplayWebinarsBecauseNoneOrError && (
             <WebinarList

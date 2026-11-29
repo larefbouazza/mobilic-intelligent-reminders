@@ -28,7 +28,7 @@ export function EmployeeProgressBar({ progressData }) {
   return (
     <Box sx={{ maxWidth: 400 }}>
       <Typography mb={1}>
-        Inscrits sur Mobilic : {" "}
+        Inscrits sur Tokrize : {" "}
         <span style={{ fontWeight: "bold" }}>
           {progressData.registeredEmployees} sur{" "}
           {progressData.declaredNbWorkers}

@@ -1,14 +1,11 @@
 import SvgIcon from "@mui/material/SvgIcon";
 import React from "react";
-import { ReactComponent as MobilicFilledIcon_ } from "../assets/images/mobilic-logo-filled.svg";
-import { ReactComponent as MobilicOutlinedIcon_ } from "../assets/images/mobilic-logo-outlined.svg";
 import { ReactComponent as PersonIcon_ } from "../assets/images/User.svg";
 import { ReactComponent as TeamIcon_ } from "../assets/images/Team.svg";
 import { ReactComponent as TruckIcon_ } from "../assets/images/Truck2.svg";
 import { ReactComponent as HammerWenchIcon_ } from "../assets/images/Work.svg";
 import { ReactComponent as TrainIcon_ } from "../assets/images/Train.svg";
 import { ReactComponent as BedIcon_ } from "../assets/images/Bed2.svg";
-import { ReactComponent as MarianneIcon_ } from "common/assets/images/marianne.svg";
 import { ReactComponent as OdometerIcon_ } from "../assets/images/Odometer.svg";
 import { ReactComponent as CheckCircleIcon_ } from "../assets/images/CheckCircle.svg";
 import { ReactComponent as DeleteIcon_ } from "../assets/images/Delete.svg";
@@ -16,7 +13,6 @@ import _ManagerImage from "../assets/images/Manager.svg";
 import _WorkerImage from "../assets/images/worker.svg";
 import _SoftwareImage from "../assets/images/software.svg";
 import _ControllerImage from "../assets/images/controller1.png";
-import _MobilicQrCode from "../assets/images/mobilic-qrcode.svg";
 import _NoDataImage from "../assets/images/no-data.png";
 import _AxecImage from "../assets/images/press-logos/axec.png";
 import _EcoLogisticsImage from "../assets/images/press-logos/ecologistics.jpg";
@@ -28,28 +24,6 @@ import _VirImage from "../assets/images/testimonials-logos/vir.jpg";
 import _AlexisDemenagementImage from "../assets/images/testimonials-logos/alexis_plus.jpg";
 import _BretagneMaceDemenagementImage from "../assets/images/testimonials-logos/bretagne_mace_demenagement.jpg";
 import DateRangeIcon from "@mui/icons-material/DateRange";
-
-export function MobilicLogoFilledIcon(props) {
-  return (
-    <SvgIcon
-      titleAccess={"mobilic-filled"}
-      {...props}
-      viewBox="0 0 255.27 297.23"
-      component={MobilicFilledIcon_}
-    />
-  );
-}
-
-export function MobilicLogoOutlinedIcon(props) {
-  return (
-    <SvgIcon
-      titleAccess={"mobilic-outlined"}
-      {...props}
-      viewBox="-5 -5 265.27 310"
-      component={MobilicOutlinedIcon_}
-    />
-  );
-}
 
 export function PersonIcon(props) {
   return (
@@ -154,17 +128,6 @@ export function DeleteIcon(props) {
   );
 }
 
-export function MarianneIcon(props) {
-  return (
-    <SvgIcon
-      titleAccess="marianne"
-      {...props}
-      viewBox="0 0 130 115"
-      component={MarianneIcon_}
-    />
-  );
-}
-
 export function NoDataImage(props) {
   return <img alt="pas de données" src={_NoDataImage} {...props} />;
 }
@@ -233,8 +196,4 @@ export function BretagneMaceDemenagementImage(props) {
       {...props}
     />
   );
-}
-
-export function MobilicQrCode(props) {
-  return <img alt="Mobilic" src={_MobilicQrCode} {...props} />;
 }

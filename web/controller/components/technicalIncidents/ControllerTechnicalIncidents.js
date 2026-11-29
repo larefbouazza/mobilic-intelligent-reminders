@@ -5,7 +5,7 @@ import Container from "@mui/material/Container";
 import { makeStyles } from "@mui/styles";
 import { fr } from "@codegouvfr/react-dsfr";
 import { useHistory, useLocation } from "react-router-dom";
-import { MobilicHeader } from "../../../common/Header";
+import { TokrizeHeader } from "../../../common/Header";
 import { Main } from "../../../common/semantics/Main";
 import { usePageTitle } from "../../../common/UsePageTitle";
 import { useApi } from "common/utils/api";
@@ -84,7 +84,7 @@ function formatIncidentDuration(incident) {
 }
 
 export function ControllerTechnicalIncidents() {
-  usePageTitle("Dysfonctionnements techniques - Mobilic");
+  usePageTitle("Dysfonctionnements techniques - Tokrize");
   const classes = useStyles();
   const api = useApi();
   const history = useHistory();
@@ -123,7 +123,7 @@ export function ControllerTechnicalIncidents() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main maxWidth={false}>
         <Container maxWidth={false} className={classes.container}>
           {returnTo && (
@@ -136,7 +136,7 @@ export function ControllerTechnicalIncidents() {
             </Box>
           )}
           <Typography variant="h1" sx={{ fontSize: "1.5rem", mb: 2 }}>
-            Registre des dysfonctionnements connus par Mobilic
+            Registre des dysfonctionnements connus par Tokrize
           </Typography>
           <Typography sx={{ mb: 3 }}>
             Vérifiez si une impossibilité d’enregistrement du temps de travail

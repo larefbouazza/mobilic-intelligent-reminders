@@ -26,7 +26,7 @@ import {
   useLoadingScreen
 } from "common/utils/loading";
 
-import { MobilicHeader } from "../common/Header";
+import { TokrizeHeader } from "../common/Header";
 import { makeStyles } from "@mui/styles";
 import { useIsWidthUp } from "common/utils/useWidth";
 import { useSnackbarAlerts } from "../common/Snackbar";
@@ -238,7 +238,7 @@ function InternalAdmin() {
           id: adminStore.companyId
         }) && <UpdateCompanyBusinessTypeModal />}
       {!!company && shouldUpdateNbWorker(company) && <UpdateNbWorkerModal />}
-      <MobilicHeader />
+      <TokrizeHeader />
       <MissionDrawerContextProvider
         setShouldRefreshData={shouldRefreshDataSetter}
         refreshData={refreshData}

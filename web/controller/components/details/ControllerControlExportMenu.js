@@ -20,7 +20,7 @@ export function ControllerControlExportMenu() {
   const { controlId, canDownloadBDC, controlType } = useControl();
   const [exportMenuAnchorEl, setExportMenuAnchorEl] = React.useState(null);
 
-  const isControlMobilic = React.useMemo(
+  const isControlTokrize = React.useMemo(
     () => controlType === CONTROL_TYPES.MOBILIC.label,
     [controlType]
   );
@@ -52,7 +52,7 @@ export function ControllerControlExportMenu() {
           "aria-labelledby": "control-export-button"
         }}
       >
-        {isControlMobilic && (
+        {isControlTokrize && (
           <MenuItem
             onClick={() => {
               setExportMenuAnchorEl(null);
@@ -85,7 +85,7 @@ export function ControllerControlExportMenu() {
           </ListItemIcon>
           <Typography>Export Excel</Typography>
         </MenuItem>
-        {isControlMobilic && (
+        {isControlTokrize && (
           <MenuItem
             disabled={!canDownloadBDC}
             onClick={async () => {

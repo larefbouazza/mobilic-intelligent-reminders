@@ -2,7 +2,7 @@ import React from "react";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
-import { MobilicHeader } from "../../common/Header";
+import { TokrizeHeader } from "../../common/Header";
 import { Footer } from "../footer";
 import { PaperContainerTitle } from "../../common/PaperContainer";
 import { Breadcrumb } from "@codegouvfr/react-dsfr/Breadcrumb";
@@ -25,7 +25,7 @@ const useStyles = makeStyles(theme => ({
 }));
 
 export function RegulationPage() {
-  usePageTitle("Réglementation - Mobilic");
+  usePageTitle("Réglementation - Tokrize");
   const classes = resourcePagesClasses();
   const history = useHistory();
 
@@ -45,7 +45,7 @@ export function RegulationPage() {
 
   return (
     <>
-      <MobilicHeader />
+      <TokrizeHeader />
       <Main
         maxWidth={false}
         className={`${classes.container} ${classes.whiteSection}`}

@@ -20,7 +20,7 @@ function defaultNormalize(token) {
 }
 
 const DEFAULT_VALIDATION_ERROR =
-  "Le format saisi n'est pas valide. Saisissez une adresse e-mail (prenom.nom@domaine.fr) ou un identifiant Mobilic (nombre entier).";
+  "Le format saisi n'est pas valide. Saisissez une adresse e-mail (prenom.nom@domaine.fr) ou un identifiant Tokrize (nombre entier).";
 
 export default function useListEntries({
   validationFn = isValidEntry,

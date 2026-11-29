@@ -42,7 +42,7 @@ export default function AcceptCguModal({ onAccept, onReject, handleClose }) {
         <Typography>
           <>
             {hasTurnedDown
-              ? "Votre compte Mobilic sera supprimé car vous n’avez pas accepté les"
+              ? "Votre compte Tokrize sera supprimé car vous n’avez pas accepté les"
               : "Nous avons récemment changé nos"}{" "}
             <ExternalLink
               url={CGU_EXTERNAL_URL}
@@ -52,7 +52,7 @@ export default function AcceptCguModal({ onAccept, onReject, handleClose }) {
           </>
         </Typography>
         <Typography sx={{ marginTop: 1 }}>
-          Pour continuer à bénéficier des services Mobilic, nous vous invitons à
+          Pour continuer à bénéficier des services Tokrize, nous vous invitons à
           les lire et à les accepter.
         </Typography>
         <Checkbox

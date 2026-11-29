@@ -38,7 +38,7 @@ export default function ControllerExportC1BAll({
       content={
         <>
           <p>
-            Mobilic permet d'exporter les données d'activité au format C1B, qui
+            Tokrize permet d'exporter les données d'activité au format C1B, qui
             est le format utilisé pour les données des{" "}
             <strong>cartes conducteur</strong> de{" "}
             <strong>chronotachygraphe</strong>.
@@ -52,7 +52,7 @@ export default function ControllerExportC1BAll({
           </p>
           <Notice
             type="warning"
-            description={`Seuls les contrôles de type "Mobilic" seront exportés au format C1B.`}
+            description={`Seuls les contrôles de type "Tokrize" seront exportés au format C1B.`}
           />
           <Typography variant="h4" className={classes.subtitle}>
             Options

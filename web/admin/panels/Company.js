@@ -122,7 +122,7 @@ const COMPANY_SUB_PANELS = [
 ];
 
 function SubNavigationToggle({ view }) {
-  usePageTitle("Entreprise(s) - Mobilic");
+  usePageTitle("Entreprise(s) - Tokrize");
   const classes = usePanelStyles();
   const history = useHistory();
 

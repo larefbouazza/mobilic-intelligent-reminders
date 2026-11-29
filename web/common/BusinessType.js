@@ -147,7 +147,7 @@ export function BusinessType({
               </>
             }
             linkText="À quoi sert cette information ?"
-            linkUrl="https://faq.mobilic.beta.gouv.fr/usages-et-fonctionnement-de-mobilic-gestionnaire/gestionnaire-parametrer-mon-entreprise"
+            linkUrl="https://tokrize.com/usages-et-fonctionnement-de-tokrize-gestionnaire/gestionnaire-parametrer-mon-entreprise"
           />
         </Box>
       )}

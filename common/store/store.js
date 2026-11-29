@@ -49,8 +49,8 @@ export class StoreSyncedWithLocalStorageProvider extends React.Component {
   testStorage = () => {
     try {
       const testKey = "__test__";
-      this.storage.setItem(testKey, "mobilic");
-      const test = this.storage.getItem(testKey) === "mobilic";
+      this.storage.setItem(testKey, "tokrize");
+      const test = this.storage.getItem(testKey) === "tokrize";
       this.storage.removeItem(testKey);
       return test;
     } catch (err) {
