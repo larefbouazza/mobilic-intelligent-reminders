@@ -138,6 +138,14 @@ export function updateCompanyDetailsReducer(
       )
     ),
     settings: companiesPayload[0].settings,
+    preventiveAlerts: flatMap(
+      companiesPayload.map(c =>
+        (c.preventiveAlerts || []).map(alert => ({
+          ...alert,
+          companyId: c.id
+        }))
+      )
+    ),
     pendingValidationsCount:
       companiesPayload[0].dashboardSummary?.pendingValidationsCount || 0,
     areCompanyEssentialsLoaded: true,

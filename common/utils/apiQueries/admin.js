@@ -164,6 +164,17 @@ export const ADMIN_COMPANIES_QUERY = gql`
         name
         nbWorkers
         ...CompanySettings
+        preventiveAlerts {
+          id
+          userId
+          kind
+          status
+          scheduledFor
+          sentAt
+          respondedAt
+          payload
+          failureReason
+        }
         dashboardSummary {
           pendingValidationsCount
         }
@@ -568,6 +579,8 @@ export const EDIT_COMPANY_SETTINGS_MUTATION = gql`
     $allowOtherTask: Boolean
     $otherTaskLabel: String
     $allowTemporaryEmployees: Boolean
+    $intelligentNotificationsEnabled: Boolean
+    $intelligentNotificationsConfig: GenericScalar
   ) {
     editCompanySettings(
       companyId: $companyId
@@ -580,6 +593,8 @@ export const EDIT_COMPANY_SETTINGS_MUTATION = gql`
       allowOtherTask: $allowOtherTask
       otherTaskLabel: $otherTaskLabel
       allowTemporaryEmployees: $allowTemporaryEmployees
+      intelligentNotificationsEnabled: $intelligentNotificationsEnabled
+      intelligentNotificationsConfig: $intelligentNotificationsConfig
     ) {
       id
       ...CompanySettings

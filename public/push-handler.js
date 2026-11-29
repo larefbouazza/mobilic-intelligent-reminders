@@ -9,8 +9,12 @@ self.addEventListener("push", function (event) {
   }
 
   var title = payload.title || "Mobilic";
+  var safetyNotice =
+    payload.data && payload.data.driver_safety
+      ? "\n\n" + payload.data.driver_safety
+      : "";
   var options = {
-    body: payload.body || "",
+    body: (payload.body || "") + safetyNotice,
     icon: "/logos/logo192.png",
     badge: "/logos/logo48-maskable.png",
     data: payload.data || {},
@@ -20,6 +24,12 @@ self.addEventListener("push", function (event) {
     requireInteraction: true
   };
 
+  // Intelligent reminders may provide OS-level actions. Existing campaign
+  // payloads remain unchanged because actions are optional.
+  var pushActions = payload.actions || (payload.data && payload.data.actions);
+  if (Array.isArray(pushActions)) options.actions = pushActions;
+  if (payload.data && payload.data.url) options.data.url = payload.data.url;
+
   event.waitUntil(self.registration.showNotification(title, options));
 });
 
@@ -27,6 +37,9 @@ self.addEventListener("notificationclick", function (event) {
   event.notification.close();
 
   var data = event.notification.data || {};
+  var action = (data.actions || []).find(function (item) {
+    return item.action === event.action;
+  });
   if (data.campaignId && data.clickToken) {
     fetch(
       "/api/campaign-click?c=" + data.campaignId + "&t=" + data.clickToken,
@@ -41,7 +54,9 @@ self.addEventListener("notificationclick", function (event) {
           return client.focus();
         }
       }
-      return clients.openWindow("/app");
+      return clients.openWindow(
+        (action && action.url) || data.url || "/app"
+      );
     })
   );
 });

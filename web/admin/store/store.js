@@ -28,6 +28,7 @@ export function AdminStoreProvider({ children }) {
     workDays: [],
     vehicles: [],
     settings: [],
+    preventiveAlerts: [],
     knownAddresses: [],
     employments: [],
     companies: [],
