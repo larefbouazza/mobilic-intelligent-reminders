@@ -4,11 +4,11 @@ self.addEventListener("push", function (event) {
     try {
       payload = event.data.json();
     } catch (e) {
-      payload = { title: "Mobilic", body: event.data.text() };
+      payload = { title: "Tokrize Temps Pro", body: event.data.text() };
     }
   }
 
-  var title = payload.title || "Mobilic";
+  var title = payload.title || "Tokrize Temps Pro";
   var safetyNotice =
     payload.data && payload.data.driver_safety
       ? "\n\n" + payload.data.driver_safety

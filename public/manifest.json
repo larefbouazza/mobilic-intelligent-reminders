@@ -1,6 +1,6 @@
 {
-  "short_name": "Mobilic",
-  "name": "Mobilic",
+  "short_name": "Tokrize",
+  "name": "Tokrize Temps Pro",
   "icons": [
     {
       "src": "favicon.svg",
@@ -75,7 +75,7 @@
   "background_color": "#3284FF",
   "orientation": "portrait",
   "lang": "fr",
-  "description": "Outil d'enregistrement du temps de travail dans le transport routier léger.",
+  "description": "Suivi du temps de travail, des pauses et des équipes mobiles par Tokrize Temps Pro.",
   "screenshots": [
     {
       "src": "screenshots/app-landing.png",
