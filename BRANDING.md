@@ -12,3 +12,15 @@
   and the dependency metadata; they are legal notices, not product branding.
 - All privacy, terms, data-retention, hosting and contact details must match
   the actual production infrastructure before a store submission.
+
+## Public website
+
+Run `node scripts/build-tokrize-demo.mjs` and serve `dist/` with a static
+HTTP server. The build checks every published file against an explicit list and
+rejects legacy branding, official links, embedded media and remote resources.
+The public website is a simulation with no accounts or employee records.
+Its reminder time uses the device clock while the tab is visible. Sound and
+vibration in the manual test depend on the device and browser.
+
+The repository also retains the legacy full application as development code.
+It uses a separate build output and must not be deployed to the public site.
