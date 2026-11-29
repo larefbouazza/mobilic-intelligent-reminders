@@ -33,6 +33,8 @@ the equivalent validation.
   it has no close button and remains until the worker chooses an action or
   selects the explicit "not working today" option. This is an in-app gate,
   not an operating-system full-screen intent.
+- Manager push alerts identify the worker and the missing step, with a
+  "Voir le salarié" action. They do not alter the worker's recorded time.
 - The driver-safety notice is included in reminder payloads.
 - Push notifications request a short vibration pattern and the normal system
   notification sound. The browser/phone may suppress either one through
