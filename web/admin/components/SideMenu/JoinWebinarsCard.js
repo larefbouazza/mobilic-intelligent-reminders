@@ -4,6 +4,7 @@ import WebinardsSvg from "common/assets/images/picto-community.svg";
 
 export function JoinWebinarsCard() {
   const modals = useModals();
+  if (!process.env.REACT_APP_FETCH_WEBINARS) return null;
 
 
   return (

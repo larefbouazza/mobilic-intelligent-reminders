@@ -6,6 +6,7 @@ import { useAdminStore } from "../store/store";
 import { useLocation } from "react-router-dom";
 import { useApi } from "common/utils/api";
 import { ADMIN_PREVENTIVE_ALERTS_QUERY } from "common/utils/apiQueries/admin";
+import { formatDateTimeLiteral } from "common/utils/time";
 
 const useStyles = makeStyles(theme => ({
   title: { ...theme.typography.h4, fontSize: "1.375rem" },
@@ -93,7 +94,7 @@ export default function PreventiveAlerts({ company }) {
                 <TableCell>
                   <Chip size="small" label={alert.status === "sent" ? "Notification envoyée" : "Visible ici"} />
                 </TableCell>
-                <TableCell>{alert.scheduledFor || "—"}</TableCell>
+                <TableCell>{alert.scheduledFor ? formatDateTimeLiteral(alert.scheduledFor, true) : "—"}</TableCell>
               </TableRow>
             ))}
           </TableBody>

@@ -21,45 +21,6 @@ import { usePageTitle } from "../../common/UsePageTitle";
 import { Button } from "@codegouvfr/react-dsfr/Button";
 import { Main } from "../../common/semantics/Main";
 
-export const RESOURCES_DOCUMENT = {
-  noticeUtilisation: {
-    gestionnaire: {
-      slideshare:
-        "https://www.slideshare.net/slideshow/embed_code/key/5qE1tW5HS38tDT",
-      download:
-        "https://drive.google.com/uc?export=download&id=1tIDN9OaqC6c23-TvLcM4aH_IZvIyPjCp"
-    },
-    salarie: {
-      slideshare:
-        "https://www.slideshare.net/slideshow/embed_code/key/oLCKAvydrLM3XI",
-      download:
-        "https://drive.google.com/uc?export=download&id=130GKccHEdlh-9Wll_mCxUutO0_3_bsH2"
-    },
-    controleur: {
-      slideshare:
-        "https://www.slideshare.net/slideshow/embed_code/key/xrWKif7T7uQot5",
-      download:
-        "https://resana.numerique.gouv.fr/public/information/consulterAccessUrl?cle_url=1340910129BmoHYVZeWDMNMQAwVzsCJlM/VGYOLwA5BGsEYQRsDjZUaAM3VTAFMABjAGJRYQ=="
-    },
-    ITAgent: {
-      slideshare: "https://www.slideshare.net/slideshow/embed_code/key/9I72Emjfl2Shwm",
-      download: 
-        "https://resana.numerique.gouv.fr/public/information/consulterAccessUrl?cle_url=2043758308VDgGYAAIWTIGOlBgAGwEIABsUmBTcgM6VDtRNAJqWWFSbgg8B2JVYA1pB2cCMw=="
-    },
-    controleurConnected: {
-      slideshare:
-        "https://www.slideshare.net/slideshow/embed_code/key/2jcpFVS7vjn3ja",
-      download:
-        "https://resana.numerique.gouv.fr/public/information/consulterAccessUrl?cle_url=1249997410VDgIbgAIUzgFOVZmAm5Xc1A8Dz0HJgE4BmkFYFQ8XWUFOQg8UDVVYAJmUDJWYw=="
-    }
-  },
-  brochure: {
-    slideshare:
-      "https://www.slideshare.net/slideshow/embed_code/key/rEp8tLHepYoNiT",
-    download:
-      "https://drive.google.com/uc?id=1PqT645T1tzaHGwIbbBg6l0VeOfxrd02t&export=download"
-  }
-};
 
 export function ResourcePage() {
   usePageTitle("Documentation - Tokrize");

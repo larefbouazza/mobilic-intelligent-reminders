@@ -63,9 +63,7 @@ const Title = () => {
   const classes = useStyles();
   return (
     <Typography variant="h3" component="h2" className={classes.title}>
-      La plateforme numérique gouvernementale du suivi de temps de travail dans
-      <br />
-      le transport routier léger.
+      Le suivi des heures de travail, des pauses et des missions avec Tokrize.
     </Typography>
   );
 };

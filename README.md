@@ -13,6 +13,8 @@ for delivery and field-service organizations.
 
 ## Development
 
+For the full employee/manager pilot, see [local setup and verification](docs/intelligent-reminders/PILOT.md).
+
 ```bash
 pnpm install --frozen-lockfile
 pnpm start
