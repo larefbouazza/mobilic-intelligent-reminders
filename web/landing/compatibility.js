@@ -120,15 +120,7 @@ function CompatibilityContent() {
                 <li>2 Go de RAM minimum (3 Go recommandé)</li>
                 <li>100 Mo d'espace de stockage disponible</li>
                 <li>
-                  Téléchargez l'application depuis le{" "}
-                  <a
-                    href="https://play.google.com/store/apps/details?id=fr.gouv.tokrize"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Google Play Store (nouvelle fenêtre)"
-                  >
-                    Google Play Store
-                  </a>
+                  Ouvrez Tokrize dans votre navigateur, puis utilisez son menu pour ajouter le site à l’écran d’accueil.
                 </li>
               </ul>
               <p className={fr.cx("fr-text--sm", "fr-mb-0")}>

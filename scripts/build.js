@@ -213,7 +213,14 @@ function build(previousFileSizes) {
 function copyPublicFolder() {
   fs.copySync(paths.appPublic, paths.appBuild, {
     dereference: true,
-    filter: file => file !== paths.appHtml
+    filter: file =>
+      file !== paths.appHtml &&
+      !["logos", "splashscreens", "screenshots"].includes(
+        path.relative(paths.appPublic, file).split(path.sep)[0]
+      )
   });
-  fs.copySync(path.join(paths.appPath, "LICENSE.txt"), path.join(paths.appBuild, "source-license.txt"));
+  fs.copySync(
+    path.join(paths.appPath, "LICENSE.txt"),
+    path.join(paths.appBuild, "source-license.txt")
+  );
 }
