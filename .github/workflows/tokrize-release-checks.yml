@@ -1,0 +1,52 @@
+name: Tokrize frontend release checks
+on:
+  pull_request:
+  push:
+    branches: [main, 'codex/**']
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Install frozen dependencies
+        run: |
+          corepack enable
+          pnpm --version
+          pnpm install --frozen-lockfile
+      - name: Build full application
+        run: pnpm build
+      - name: Package separately verified public simulation
+        run: node scripts/build-tokrize-demo.mjs
+      - name: Ensure both outputs exist and remain separate
+        run: |
+          test -s build/index.html
+          test -s dist/index.html
+          test -s dist/tokrize.js
+          test -s dist/service-worker.js
+          test -s dist/manifest.json
+          test -s dist/legal-notices/index.html
+          test -s dist/donnees-personnelles/index.html
+          test -s dist/privacy-policy/index.html
+          if cmp -s build/index.html dist/index.html; then exit 1; fi
+      - name: Upload full application build (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: tokrize-full-app-${{ github.sha }}
+          path: build/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload simulation (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: tokrize-demo-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
